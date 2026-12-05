@@ -50,6 +50,14 @@ export const projects: Project[] = [
     tags: ["tauri", "nextjs", "pm2"],
   },
   {
+    slug: "agent-gui",
+    repo: "mintsoft-opensource/agent-gui",
+    name: "agent-gui",
+    status: "released",
+    category: "desktop",
+    tags: ["tauri", "claude-code", "ai-agents"],
+  },
+  {
     slug: "pane-sticker",
     repo: "mintsoft-opensource/pane-sticker",
     name: "PaneSticker",

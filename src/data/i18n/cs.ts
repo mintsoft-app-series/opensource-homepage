@@ -57,6 +57,10 @@ export default {
       tagline: "Multiplatformní desktopové GUI pro správce procesů PM2 s živými logy",
       highlights: ["Tabulka procesů, restart/stop a runtime metriky na první pohled", "Živý výpis stdout/stderr s vyhledáváním a sloučeným zobrazením", "macOS · Windows · Linux"],
     },
+    "agent-gui": {
+      tagline: "Všechny místní relace Claude Code v jednom okně — stav, tokeny, náklady a také skilly a agenti",
+      highlights: ["Živý stav, tokeny a odhad nákladů každé běžící relace", "Relace čekající na vstup jsou zvýrazněné, s živou časovou osou", "Úklid nainstalovaných skillů a agentů s košem a obnovením"],
+    },
     "pane-sticker": {
       tagline: "Překryv, který popíše každý panel Windows Terminal jeho skutečným pracovním adresářem",
       highlights: ["Živě sleduje rozdělení, změny velikosti i přesuny", "Zůstává na kořeni projektu, i když agenti jako Claude Code přeskakují mezi složkami", "Jediný přenosný soubor .exe"],

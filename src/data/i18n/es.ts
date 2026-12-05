@@ -57,6 +57,10 @@ export default {
       tagline: "Una interfaz de escritorio multiplataforma para el gestor de procesos PM2, con logs en vivo",
       highlights: ["Tabla de procesos, reinicio/parada y métricas en ejecución de un vistazo", "Seguimiento en vivo de stdout/stderr con búsqueda y vista combinada", "macOS · Windows · Linux"],
     },
+    "agent-gui": {
+      tagline: "Todas tus sesiones locales de Claude Code en una ventana — estado, tokens, coste, además de skills y agentes",
+      highlights: ["Estado, tokens y coste estimado en vivo de cada sesión activa", "Las sesiones que esperan tu respuesta destacan, con línea de tiempo en vivo", "Limpia skills y agentes instalados, con papelera y restauración"],
+    },
     "pane-sticker": {
       tagline: "Una superposición que etiqueta cada panel de Windows Terminal con su directorio de trabajo real",
       highlights: ["Sigue en vivo las divisiones, los cambios de tamaño y los movimientos", "Se mantiene en la raíz del proyecto aunque agentes como Claude Code salten de carpeta", "Un único .exe portable"],

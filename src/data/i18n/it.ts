@@ -57,6 +57,10 @@ export default {
       tagline: "Un'interfaccia desktop multipiattaforma per il gestore di processi PM2, con log in tempo reale",
       highlights: ["Tabella dei processi, riavvio/arresto e metriche di runtime a colpo d'occhio", "Tail in tempo reale di stdout/stderr con ricerca e vista unificata", "macOS · Windows · Linux"],
     },
+    "agent-gui": {
+      tagline: "Tutte le sessioni locali di Claude Code in una finestra — stato, token, costi, più skill e agenti",
+      highlights: ["Stato, token e costo stimato in tempo reale per ogni sessione attiva", "Le sessioni in attesa di input risaltano, con timeline in tempo reale", "Riordina skill e agenti installati, con cestino e ripristino"],
+    },
     "pane-sticker": {
       tagline: "Un overlay che etichetta ogni riquadro di Windows Terminal con la sua vera directory di lavoro",
       highlights: ["Segue in tempo reale divisioni, ridimensionamenti e spostamenti", "Resta sulla radice del progetto anche quando agenti come Claude Code cambiano cartella", "Un unico .exe portatile"],

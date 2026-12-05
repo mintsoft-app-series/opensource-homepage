@@ -57,6 +57,10 @@ export default {
       tagline: "Ett plattformsoberoende skrivbordsgränssnitt för processhanteraren PM2 med live-loggar",
       highlights: ["Processtabell, omstart/stopp och körningsmått på en blick", "Live-följning av stdout/stderr med sökning och sammanslagen vy", "macOS · Windows · Linux"],
     },
+    "agent-gui": {
+      tagline: "Alla lokala Claude Code-sessioner i ett fönster — status, tokens, kostnad samt skills och agenter",
+      highlights: ["Status, tokens och uppskattad kostnad för varje aktiv session i realtid", "Sessioner som väntar på svar sticker ut, med tidslinje i realtid", "Rensa installerade skills och agenter, med papperskorg och återställning"],
+    },
     "pane-sticker": {
       tagline: "Ett överlägg som märker varje Windows Terminal-ruta med dess verkliga arbetskatalog",
       highlights: ["Följer delningar, storleksändringar och flyttar live", "Stannar på projektroten medan agenter som Claude Code hoppar mellan mappar", "En enda portabel .exe"],

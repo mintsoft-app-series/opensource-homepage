@@ -57,6 +57,10 @@ export default {
       tagline: "Eine plattformübergreifende Desktop-Oberfläche für den Prozessmanager PM2 mit Live-Logs",
       highlights: ["Prozesstabelle, Neustart/Stopp und Laufzeitmetriken auf einen Blick", "Live-Tail von stdout/stderr mit Suche und zusammengeführter Ansicht", "macOS · Windows · Linux"],
     },
+    "agent-gui": {
+      tagline: "Alle lokalen Claude-Code-Sitzungen in einem Fenster — Status, Tokens, Kosten sowie Skills und Agents",
+      highlights: ["Live-Status, Tokens und geschätzte Kosten jeder laufenden Sitzung", "Sitzungen, die auf Eingabe warten, fallen auf – mit Live-Zeitleiste", "Installierte Skills und Agents aufräumen, mit Papierkorb und Wiederherstellung"],
+    },
     "pane-sticker": {
       tagline: "Ein Overlay, das jedes Windows-Terminal-Pane mit seinem echten Arbeitsverzeichnis beschriftet",
       highlights: ["Folgt Teilungen, Größenänderungen und Verschiebungen live", "Bleibt auf dem Projektstamm, auch wenn Agenten wie Claude Code den Ordner wechseln", "Eine einzige portable .exe"],

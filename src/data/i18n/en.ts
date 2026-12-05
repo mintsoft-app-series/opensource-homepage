@@ -57,6 +57,10 @@ export default {
       tagline: "A cross-platform desktop GUI for the PM2 process manager with live logs",
       highlights: ["Process table, restart/stop and runtime metrics at a glance", "Live stdout/stderr tail with search and merged view", "macOS · Windows · Linux"],
     },
+    "agent-gui": {
+      tagline: "One window for every local Claude Code session — status, tokens, cost, plus skills & agents",
+      highlights: ["Live status, tokens and estimated cost for every running session", "Sessions waiting for input stand out, with a live per-session timeline", "Clean up installed skills and agents, with trash and restore"],
+    },
     "pane-sticker": {
       tagline: "An overlay that labels every Windows Terminal pane with its real working directory",
       highlights: ["Follows splits, resizes and moves live", "Stays on the project root while agents like Claude Code hop folders", "Single portable .exe"],

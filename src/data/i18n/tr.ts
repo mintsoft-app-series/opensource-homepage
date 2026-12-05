@@ -57,6 +57,10 @@ export default {
       tagline: "PM2 süreç yöneticisi için canlı günlüklü, çok platformlu masaüstü GUI",
       highlights: ["Süreç tablosu, yeniden başlatma/durdurma ve çalışma zamanı metrikleri tek bakışta", "Arama ve birleşik görünümle canlı stdout/stderr takibi", "macOS · Windows · Linux"],
     },
+    "agent-gui": {
+      tagline: "Tüm yerel Claude Code oturumları tek pencerede — durum, token, maliyet ve skill ile ajan yönetimi",
+      highlights: ["Her çalışan oturumun durumu, token'ları ve tahmini maliyeti canlı", "Girdi bekleyen oturumlar öne çıkar, oturum başına canlı zaman çizelgesi", "Yüklü skill ve ajanları çöp kutusu ve geri yükleme ile temizleyin"],
+    },
     "pane-sticker": {
       tagline: "Windows Terminal'in her bölmesine gerçek çalışma dizinini yazan bir bindirme",
       highlights: ["Bölme, yeniden boyutlandırma ve taşımayı canlı takip eder", "Claude Code gibi ajanlar klasörler arasında gezinse de proje kökünde kalır", "Tek bir taşınabilir .exe"],

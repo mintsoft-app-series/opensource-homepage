@@ -57,6 +57,10 @@ export default {
       tagline: "带实时日志的 PM2 进程管理跨平台桌面 GUI",
       highlights: ["进程列表、重启/停止和运行指标一目了然", "实时 stdout/stderr 日志，支持搜索和合并视图", "macOS · Windows · Linux"],
     },
+    "agent-gui": {
+      tagline: "在一个窗口查看所有本地 Claude Code 会话 — 状态、Token、成本，以及技能与代理管理",
+      highlights: ["实时显示所有运行中会话的状态、Token 和估算成本", "突出显示等待输入的会话，并提供每个会话的实时时间线", "整理已安装的技能和代理（回收站与恢复）"],
+    },
     "pane-sticker": {
       tagline: "在 Windows Terminal 的每个窗格上标注其真实工作目录的悬浮层",
       highlights: ["实时跟随拆分、缩放和移动", "即使 Claude Code 等智能体切换目录，也始终显示项目根目录", "单文件免安装 .exe"],

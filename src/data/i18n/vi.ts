@@ -57,6 +57,10 @@ export default {
       tagline: "GUI desktop đa nền tảng cho trình quản lý tiến trình PM2, có log trực tiếp",
       highlights: ["Bảng tiến trình, restart/stop và chỉ số runtime trong một cái nhìn", "Theo dõi stdout/stderr trực tiếp, có tìm kiếm và chế độ xem gộp", "macOS · Windows · Linux"],
     },
+    "agent-gui": {
+      tagline: "Mọi phiên Claude Code cục bộ trong một cửa sổ — trạng thái, token, chi phí, cùng quản lý skill và agent",
+      highlights: ["Trạng thái, token và chi phí ước tính trực tiếp của mọi phiên đang chạy", "Phiên đang chờ nhập được làm nổi bật, kèm dòng thời gian trực tiếp", "Dọn dẹp skill và agent đã cài, có thùng rác và khôi phục"],
+    },
     "pane-sticker": {
       tagline: "Lớp phủ gắn nhãn thư mục làm việc thực của từng pane trong Windows Terminal",
       highlights: ["Theo kịp việc chia, đổi kích thước và di chuyển pane theo thời gian thực", "Giữ nguyên thư mục gốc dự án kể cả khi agent như Claude Code nhảy qua các thư mục", "Một tệp .exe portable duy nhất"],

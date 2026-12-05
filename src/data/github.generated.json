@@ -26,12 +26,12 @@
     "pushedAt": "2026-10-12T02:19:32Z",
     "defaultBranch": "master",
     "latestRelease": null,
-    "syncedAt": "2026-11-15T12:59:39.627Z"
+    "syncedAt": "2026-12-05T11:03:18.693Z"
   },
   "mintsoft-opensource/btop-gui": {
     "url": "https://github.com/mintsoft-opensource/btop-gui",
     "description": "btop-inspired cross-platform GUI system monitor (Tauri + Next.js) with remote WebSocket agents",
-    "stars": 0,
+    "stars": 1,
     "forks": 0,
     "openIssues": 0,
     "license": "Apache-2.0",
@@ -50,7 +50,7 @@
       "url": "https://github.com/mintsoft-opensource/btop-gui/releases/tag/v0.0.1",
       "publishedAt": "2026-11-14T10:02:49Z"
     },
-    "syncedAt": "2026-11-15T12:59:40.192Z"
+    "syncedAt": "2026-12-05T11:03:19.316Z"
   },
   "mintsoft-opensource/pm2-gui": {
     "url": "https://github.com/mintsoft-opensource/pm2-gui",
@@ -74,7 +74,31 @@
       "url": "https://github.com/mintsoft-opensource/pm2-gui/releases/tag/v0.0.1",
       "publishedAt": "2026-11-15T04:58:27Z"
     },
-    "syncedAt": "2026-11-15T12:59:40.805Z"
+    "syncedAt": "2026-12-05T11:03:19.967Z"
+  },
+  "mintsoft-opensource/agent-gui": {
+    "url": "https://github.com/mintsoft-opensource/agent-gui",
+    "description": "Cross-platform desktop dashboard for local Claude Code sessions, skills and agents (Tauri + Next.js)",
+    "stars": 0,
+    "forks": 0,
+    "openIssues": 0,
+    "license": "Apache-2.0",
+    "language": "TypeScript",
+    "languages": {
+      "TypeScript": 69330,
+      "Rust": 64582,
+      "CSS": 4869,
+      "JavaScript": 70
+    },
+    "topics": [],
+    "pushedAt": "2026-12-05T10:37:37Z",
+    "defaultBranch": "main",
+    "latestRelease": {
+      "tag": "v0.0.1",
+      "url": "https://github.com/mintsoft-opensource/agent-gui/releases/tag/v0.0.1",
+      "publishedAt": "2026-12-05T10:44:28Z"
+    },
+    "syncedAt": "2026-12-05T11:03:20.591Z"
   },
   "mintsoft-opensource/pane-sticker": {
     "url": "https://github.com/mintsoft-opensource/pane-sticker",
@@ -85,7 +109,7 @@
     "license": "MIT",
     "language": "C#",
     "languages": {
-      "C#": 108307
+      "C#": 115226
     },
     "topics": [
       "csharp",
@@ -96,13 +120,13 @@
       "windows-terminal",
       "wpf"
     ],
-    "pushedAt": "2026-11-15T12:33:56Z",
+    "pushedAt": "2026-11-19T13:55:40Z",
     "defaultBranch": "main",
     "latestRelease": {
-      "tag": "v1.0.13",
-      "url": "https://github.com/mintsoft-opensource/pane-sticker/releases/tag/v1.0.13",
-      "publishedAt": "2026-11-15T12:35:09Z"
+      "tag": "v1.0.15",
+      "url": "https://github.com/mintsoft-opensource/pane-sticker/releases/tag/v1.0.15",
+      "publishedAt": "2026-11-19T13:57:07Z"
     },
-    "syncedAt": "2026-11-15T12:59:41.427Z"
+    "syncedAt": "2026-12-05T11:03:21.213Z"
   }
 }
