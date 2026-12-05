@@ -23,34 +23,37 @@ const statItems = [
   <!-- Hero -->
   <section class="relative overflow-hidden">
     <div class="pointer-events-none absolute inset-0 -z-10" aria-hidden="true">
+      <div class="absolute inset-0 dot-grid"></div>
       <div class="absolute -top-40 -left-24 h-[480px] w-[480px] rounded-full bg-mint/20 blur-3xl animate-aurora"></div>
       <div class="absolute top-20 right-[-10%] h-[380px] w-[380px] rounded-full bg-[#3178c6]/10 blur-3xl animate-aurora-slow"></div>
     </div>
     <div class="page-x grid gap-12 py-16 sm:py-24 lg:grid-cols-[1.05fr_1fr] lg:items-center [&>*]:min-w-0">
       <div>
-        <p class="inline-flex items-center gap-2 rounded-full border border-line bg-page/70 px-3 py-1 font-mono text-xs text-sub">
-          <span class="h-1.5 w-1.5 rounded-full bg-mint animate-pulse"></span>{d.heroEyebrow}
+        <p class="enter inline-flex items-center gap-2 rounded-full border border-line bg-page/70 px-3 py-1 font-mono text-xs text-sub backdrop-blur" style="--d:0">
+          <span class="relative flex h-1.5 w-1.5"><span class="absolute inset-0 rounded-full bg-mint opacity-70 animate-ping"></span><span class="relative h-1.5 w-1.5 rounded-full bg-mint"></span></span>{d.heroEyebrow}
         </p>
         <h1 class="mt-6 text-[2.35rem] sm:text-5xl lg:text-[3.4rem] font-extrabold leading-[1.12] tracking-[-0.035em]">
-          {d.heroTitleA}<br /><span class="text-mint">{d.heroTitleB}</span>
+          <span class="line-mask"><span style="--d:120">{d.heroTitleA}</span></span>
+          <span class="line-mask"><span style="--d:260" class="bg-gradient-to-r from-mint to-[#3aa6ff] bg-clip-text text-transparent">{d.heroTitleB}</span></span>
         </h1>
-        <p class="mt-6 max-w-xl text-lg text-sub leading-relaxed">{d.heroSub}</p>
-        <div class="mt-8 flex flex-wrap gap-3">
-          <a href="#projects" class="rounded-xl bg-btn text-btn-text px-5 py-3 text-sm font-semibold hover:opacity-90">{d.ctaProjects}</a>
-          <a href={orgUrl} class="rounded-xl border border-line-strong px-5 py-3 text-sm font-semibold hover:bg-soft">{d.ctaGithub} ↗</a>
+        <p class="enter mt-6 max-w-xl text-lg text-sub leading-relaxed" style="--d:420">{d.heroSub}</p>
+        <div class="enter mt-8 flex flex-wrap gap-3" style="--d:540">
+          <a href="#projects" class="group inline-flex items-center gap-2 rounded-xl bg-btn text-btn-text px-5 py-3 text-sm font-semibold transition hover:-translate-y-0.5 hover:shadow-lg hover:shadow-mint/20">{d.ctaProjects}<span class="transition group-hover:translate-y-0.5" aria-hidden="true">↓</span></a>
+          <a href={orgUrl} class="rounded-xl border border-line-strong bg-page/60 px-5 py-3 text-sm font-semibold backdrop-blur transition hover:-translate-y-0.5 hover:bg-soft">{d.ctaGithub} ↗</a>
         </div>
       </div>
-      <Terminal />
+      <div class="enter" style="--d:300"><Terminal /></div>
     </div>
   </section>
 
   <!-- Stats -->
   <section class="page-x">
-    <dl class="grid grid-cols-2 sm:grid-cols-4 rounded-2xl border border-line divide-x divide-y sm:divide-y-0 divide-line overflow-hidden">
+    <dl data-reveal class="grid grid-cols-2 sm:grid-cols-4 rounded-2xl border border-line bg-page/70 backdrop-blur divide-x divide-y sm:divide-y-0 divide-line overflow-hidden">
       {statItems.map((it) => (
-        <div class="p-5 sm:p-6">
+        <div class="group relative p-5 sm:p-6">
+          <span class="absolute inset-x-5 top-0 h-px bg-gradient-to-r from-transparent via-mint/60 to-transparent opacity-0 transition group-hover:opacity-100" aria-hidden="true"></span>
           <dt class="text-xs text-sub">{it.l}</dt>
-          <dd class="mt-1 text-3xl font-bold tabular-nums tracking-tight">{it.v}</dd>
+          <dd class="mt-1 text-3xl font-bold tabular-nums tracking-tight" data-count={it.v}>{it.v}</dd>
         </div>
       ))}
     </dl>
@@ -58,7 +61,7 @@ const statItems = [
 
   <!-- Projects -->
   <section id="projects" class="page-x scroll-mt-20 pt-24">
-    <div class="flex flex-col gap-6 sm:flex-row sm:items-end sm:justify-between">
+    <div data-reveal class="flex flex-col gap-6 sm:flex-row sm:items-end sm:justify-between">
       <div>
         <h2 class="text-3xl font-bold tracking-tight">{d.projectsTitle}</h2>
         <p class="mt-2 text-sub">{d.projectsSub}</p>
@@ -74,19 +77,20 @@ const statItems = [
       <p class="mt-8 rounded-xl border border-mint/30 bg-mint/5 px-4 py-3 text-sm text-mint-ink">{d.emptyReleased}</p>
     )}
     <div id="grid" class="mt-8 grid gap-5 sm:grid-cols-2 lg:grid-cols-3 [&>*]:min-w-0">
-      {sorted.map((p) => <ProjectCard p={p} lang={lang} />)}
+      {sorted.map((p, i) => <ProjectCard p={p} lang={lang} i={i % 3} />)}
     </div>
   </section>
 
   <!-- Principles -->
   <section class="page-x pt-24">
-    <h2 class="text-3xl font-bold tracking-tight">{d.principlesTitle}</h2>
+    <h2 data-reveal class="text-3xl font-bold tracking-tight">{d.principlesTitle}</h2>
     <div class="mt-8 grid gap-5 md:grid-cols-3">
       {d.principles.map((pr, i) => (
-        <div class="rounded-2xl bg-soft p-6">
-          <p class="font-mono text-xs text-mint-ink">0{i + 1}</p>
-          <h3 class="mt-3 text-lg font-bold">{pr.t}</h3>
-          <p class="mt-2 text-sub leading-relaxed">{pr.d}</p>
+        <div data-reveal style={`--i:${i}`} class="group relative overflow-hidden rounded-2xl border border-line bg-soft p-6 transition hover:border-mint/40">
+          <span class="pointer-events-none absolute -end-2 -top-6 select-none font-logo text-[6.5rem] font-bold leading-none text-transparent [-webkit-text-stroke:1px_var(--line-strong)] transition duration-500 group-hover:[-webkit-text-stroke:1px_var(--mint)] group-hover:-translate-y-1" aria-hidden="true">0{i + 1}</span>
+          <p class="relative font-mono text-xs text-mint-ink">0{i + 1}</p>
+          <h3 class="relative mt-3 text-lg font-bold">{pr.t}</h3>
+          <p class="relative mt-2 text-sub leading-relaxed">{pr.d}</p>
         </div>
       ))}
     </div>
@@ -94,7 +98,8 @@ const statItems = [
 
   <!-- Contribute -->
   <section id="contribute" class="page-x scroll-mt-20 pt-24">
-    <div class="grid gap-10 rounded-3xl border border-line p-6 sm:p-10 lg:grid-cols-2 lg:items-center [&>*]:min-w-0">
+    <div data-reveal class="relative grid gap-10 overflow-hidden rounded-3xl border border-line p-6 sm:p-10 lg:grid-cols-2 lg:items-center [&>*]:min-w-0">
+      <div class="pointer-events-none absolute -bottom-32 -end-32 -z-10 h-80 w-80 rounded-full bg-mint/15 blur-3xl animate-aurora" aria-hidden="true"></div>
       <div>
         <h2 class="text-3xl font-bold tracking-tight">{d.contributeTitle}</h2>
         <p class="mt-3 text-sub leading-relaxed">{d.contributeSub}</p>
@@ -119,8 +124,9 @@ const statItems = [
 </Base>
 
 <style is:global>
-  .filter { border-radius: 9999px; border: 1px solid var(--line-strong); padding: 0.375rem 0.875rem; font-size: 0.8125rem; color: var(--sub); }
-  .filter:hover { color: var(--ink); }
+  .filter { transition: background-color .2s, color .2s, border-color .2s, transform .2s; border-radius: 9999px; border: 1px solid var(--line-strong); padding: 0.375rem 0.875rem; font-size: 0.8125rem; color: var(--sub); }
+  .filter:hover { color: var(--ink); border-color: var(--mint); }
+  .filter:active { transform: scale(0.96); }
   .filter[aria-pressed="true"] { background: var(--btn); color: var(--btn-text); border-color: var(--btn); }
 </style>
 <script>
@@ -131,6 +137,14 @@ const statItems = [
     bar.querySelectorAll("button").forEach((x) => x.setAttribute("aria-pressed", String(x === b)));
     document.querySelectorAll<HTMLElement>("#grid [data-cat]").forEach((c) => {
       c.hidden = b.dataset.f !== "all" && c.dataset.cat !== b.dataset.f;
+    });
+    let k = 0;
+    document.querySelectorAll<HTMLElement>("#grid [data-cat]:not([hidden])").forEach((c) => {
+      c.classList.add("in");
+      c.classList.remove("pop");
+      void c.offsetWidth; // 애니메이션 재시작
+      c.style.setProperty("--k", String(k++));
+      c.classList.add("pop");
     });
   });
 </script>

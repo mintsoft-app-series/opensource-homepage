@@ -14,6 +14,8 @@ const desc = description ?? d.metaDesc;
 const canonical = new URL(prefix(lang) + path, site.site.url).href;
 const alternates = locales.map((l) => ({ l, href: new URL(prefix(l) + path, site.site.url).href }));
 const koHref = new URL(path, site.site.url).href;
+// GA4 — site.json 의 gaMeasurementId 가 비어 있으면 스니펫을 넣지 않는다.
+const gaId = site.site.gaMeasurementId?.trim();
 ---
 <!doctype html>
 <html lang={lang} dir={dirOf(lang)}>
@@ -41,12 +43,24 @@ const koHref = new URL(path, site.site.url).href;
     <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,700&family=JetBrains+Mono:wght@400;600&display=swap" />
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css" />
     <script is:inline>
+      document.documentElement.classList.add("js");
       try {
         const s = localStorage.getItem("theme");
         const dark = s ? s === "dark" : matchMedia("(prefers-color-scheme: dark)").matches;
         document.documentElement.classList.toggle("dark", dark);
       } catch {}
     </script>
+    {gaId && (
+      <>
+        <script is:inline async src={`https://www.googletagmanager.com/gtag/js?id=${gaId}`}></script>
+        <script is:inline define:vars={{ gaId }}>
+          window.dataLayer = window.dataLayer || [];
+          function gtag() { dataLayer.push(arguments); }
+          gtag("js", new Date());
+          gtag("config", gaId);
+        </script>
+      </>
+    )}
   </head>
   <body class="min-h-dvh flex flex-col">
     <a href="#main" class="sr-only focus:not-sr-only focus:fixed focus:top-3 focus:start-3 focus:z-50 bg-btn text-btn-text px-3 py-2 rounded-md">Skip</a>
@@ -62,6 +76,41 @@ const koHref = new URL(path, site.site.url).href;
         const [u, s] = units.find(([, s]) => Math.abs(diff) >= s) ?? ["minute", 60];
         el.textContent = rtf(document.documentElement.lang).format(Math.round(diff / s), u);
       });
+      const reduce = matchMedia("(prefers-reduced-motion: reduce)").matches;
+      // 스크롤 등장 — [data-reveal] 이 화면에 들어오면 .in 을 붙인다(형제 순서대로 --i 지연).
+      const io = new IntersectionObserver((es) => es.forEach((e) => {
+        if (!e.isIntersecting) return;
+        e.target.classList.add("in");
+        io.unobserve(e.target);
+      }), { rootMargin: "0px 0px -8% 0px", threshold: 0.12 });
+      document.querySelectorAll<HTMLElement>("[data-reveal]").forEach((el) => io.observe(el));
+      // 숫자 카운트업
+      const co = new IntersectionObserver((es) => es.forEach((e) => {
+        if (!e.isIntersecting) return;
+        co.unobserve(e.target);
+        const el = e.target as HTMLElement;
+        const to = Number(el.dataset.count);
+        if (reduce || !to) return;
+        const t0 = performance.now(), dur = 1100;
+        const tick = (t: number) => {
+          const k = Math.min(1, (t - t0) / dur);
+          el.textContent = String(Math.round(to * (1 - Math.pow(1 - k, 3))));
+          if (k < 1) requestAnimationFrame(tick);
+        };
+        el.textContent = "0";
+        requestAnimationFrame(tick);
+      }), { threshold: 0.6 });
+      document.querySelectorAll<HTMLElement>("[data-count]").forEach((el) => co.observe(el));
+      // 카드 스포트라이트 — 커서 위치를 CSS 변수로 넘긴다.
+      if (!reduce && matchMedia("(hover: hover)").matches) {
+        document.querySelectorAll<HTMLElement>("[data-spot]").forEach((el) => {
+          el.addEventListener("pointermove", (ev) => {
+            const r = el.getBoundingClientRect();
+            el.style.setProperty("--mx", `${ev.clientX - r.left}px`);
+            el.style.setProperty("--my", `${ev.clientY - r.top}px`);
+          });
+        });
+      }
       // 복사 버튼
       document.querySelectorAll<HTMLButtonElement>("button[data-copy]").forEach((b) => {
         b.addEventListener("click", async () => {

@@ -4,6 +4,7 @@
     "url": "https://oss.mint-soft.com",
     "githubOrg": "mintsoft-opensource",
     "appsUrl": "https://app.mint-soft.com",
-    "contactEmail": "app@mint-soft.com"
+    "contactEmail": "app@mint-soft.com",
+    "gaMeasurementId": ""
   }
 }
