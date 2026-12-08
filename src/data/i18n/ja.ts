@@ -57,9 +57,9 @@ export default {
       tagline: "ライブログ付きで PM2 プロセス管理ができる、クロスプラットフォームのデスクトップ GUI",
       highlights: ["プロセス一覧・再起動/停止・実行時メトリクスをひと目で確認", "stdout/stderr のライブ表示に、検索と統合ビューを搭載", "macOS · Windows · Linux"],
     },
-    "agent-gui": {
-      tagline: "ローカルの Claude Code セッションをひとつの画面で — 状態・トークン・コストとスキル・エージェント管理",
-      highlights: ["実行中の全セッションの状態・トークン・推定コストをリアルタイム表示", "入力待ちセッションを強調し、セッションごとのライブタイムライン", "インストール済みスキル・エージェントの整理（ゴミ箱・復元）"],
+    "agent-dash": {
+      tagline: "Claude Code・Codex・Gemini などローカル AI コーディングエージェントをひとつの画面で — セッション・トークン・コスト・システム負荷",
+      highlights: ["実行中セッションの状態・コンテキスト・推定コストと入力待ち通知", "日・プロジェクト・モデル・エージェント別の使用量と CPU・メモリグラフ", "Claude Code・Codex・Gemini・Qwen など 17 種のエージェントに対応"],
     },
     "pane-sticker": {
       tagline: "Windows Terminal のすべてのペインに、実際の作業ディレクトリを表示するオーバーレイ",

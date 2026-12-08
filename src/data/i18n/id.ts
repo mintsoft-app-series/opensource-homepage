@@ -57,9 +57,9 @@ export default {
       tagline: "GUI desktop lintas platform untuk pengelola proses PM2 dengan log langsung",
       highlights: ["Tabel proses, restart/stop, dan metrik runtime dalam sekali lihat", "Tail stdout/stderr langsung dengan pencarian dan tampilan gabungan", "macOS · Windows · Linux"],
     },
-    "agent-gui": {
-      tagline: "Semua sesi Claude Code lokal dalam satu jendela — status, token, biaya, plus skill dan agen",
-      highlights: ["Status, token, dan perkiraan biaya setiap sesi aktif secara langsung", "Sesi yang menunggu input ditonjolkan, dengan linimasa langsung per sesi", "Rapikan skill dan agen terpasang, dengan tempat sampah dan pemulihan"],
+    "agent-dash": {
+      tagline: "Semua agen coding AI lokal dalam satu jendela — Claude Code, Codex, Gemini, dan lainnya: sesi, token, biaya, dan beban sistem",
+      highlights: ["Status, konteks, dan perkiraan biaya langsung, dengan peringatan saat menunggu input", "Penggunaan per hari, proyek, model, dan agen, plus grafik CPU dan memori", "Mendukung 17 agen termasuk Claude Code, Codex, Gemini, dan Qwen"],
     },
     "pane-sticker": {
       tagline: "Overlay yang melabeli setiap pane Windows Terminal dengan direktori kerja aslinya",

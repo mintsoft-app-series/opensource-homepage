@@ -57,9 +57,9 @@ export default {
       tagline: "Alustariippumaton työpöytäkäyttöliittymä PM2-prosessinhallintaan reaaliaikaisilla lokeilla",
       highlights: ["Prosessitaulukko, uudelleenkäynnistys/pysäytys ja suoritusmittarit yhdellä silmäyksellä", "Reaaliaikainen stdout/stderr-seuranta haulla ja yhdistetyllä näkymällä", "macOS · Windows · Linux"],
     },
-    "agent-gui": {
-      tagline: "Kaikki paikalliset Claude Code -istunnot yhdessä ikkunassa — tila, tokenit, kustannukset sekä taidot ja agentit",
-      highlights: ["Jokaisen käynnissä olevan istunnon tila, tokenit ja arvioitu hinta reaaliajassa", "Syötettä odottavat istunnot korostuvat, ja jokaisella on reaaliaikainen aikajana", "Siivoa asennetut taidot ja agentit roskakorin ja palautuksen avulla"],
+    "agent-dash": {
+      tagline: "Kaikki paikalliset tekoälykoodausagentit yhdessä ikkunassa — Claude Code, Codex, Gemini ja muut: istunnot, tokenit, kustannukset ja järjestelmäkuorma",
+      highlights: ["Tila, konteksti ja arvioitu hinta reaaliajassa sekä ilmoitus syötteen odotuksesta", "Käyttö päivän, projektin, mallin ja agentin mukaan sekä CPU- ja muistikaaviot", "Tukee 17 agenttia, mm. Claude Code, Codex, Gemini ja Qwen"],
     },
     "pane-sticker": {
       tagline: "Peittokuva, joka merkitsee jokaisen Windows Terminal -ruudun sen todellisella työhakemistolla",

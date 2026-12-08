@@ -57,9 +57,9 @@ export default {
       tagline: "PM2 프로세스 관리를 한 창에서 — 실시간 로그를 갖춘 크로스플랫폼 데스크톱 GUI",
       highlights: ["프로세스 표·재시작/중지·상세 지표를 한눈에", "stdout/stderr 실시간 로그와 검색·병합 보기", "macOS · Windows · Linux"],
     },
-    "agent-gui": {
-      tagline: "로컬 Claude Code 세션을 한 화면에서 — 상태·토큰·비용과 스킬·에이전트 관리",
-      highlights: ["실행 중인 모든 세션의 상태·토큰·추정 비용 실시간 표시", "입력 대기 세션 강조와 세션별 실시간 타임라인", "설치된 스킬·에이전트 정리(휴지통·복원)"],
+    "agent-dash": {
+      tagline: "Claude Code·Codex·Gemini 등 로컬 AI 코딩 에이전트를 한 화면에서 — 세션·토큰·비용·시스템 부하",
+      highlights: ["실행 중 세션의 상태·컨텍스트·추정 비용과 입력 대기 알림", "일·프로젝트·모델·에이전트별 사용량과 CPU·메모리 그래프", "Claude Code·Codex·Gemini·Qwen 등 17종 에이전트 지원"],
     },
     "pane-sticker": {
       tagline: "Windows Terminal 의 모든 분할 창에 실제 작업 폴더를 붙여 주는 오버레이",

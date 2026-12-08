@@ -26,7 +26,7 @@
     "pushedAt": "2026-10-12T02:19:32Z",
     "defaultBranch": "master",
     "latestRelease": null,
-    "syncedAt": "2026-12-05T12:55:19.115Z"
+    "syncedAt": "2026-12-08T03:04:24.658Z"
   },
   "mintsoft-opensource/btop-gui": {
     "url": "https://github.com/mintsoft-opensource/btop-gui",
@@ -50,7 +50,7 @@
       "url": "https://github.com/mintsoft-opensource/btop-gui/releases/tag/v0.0.1",
       "publishedAt": "2026-11-14T10:02:49Z"
     },
-    "syncedAt": "2026-12-05T12:55:19.891Z"
+    "syncedAt": "2026-12-08T03:04:25.387Z"
   },
   "mintsoft-opensource/pm2-gui": {
     "url": "https://github.com/mintsoft-opensource/pm2-gui",
@@ -74,31 +74,31 @@
       "url": "https://github.com/mintsoft-opensource/pm2-gui/releases/tag/v0.0.1",
       "publishedAt": "2026-11-15T04:58:27Z"
     },
-    "syncedAt": "2026-12-05T12:55:20.514Z"
+    "syncedAt": "2026-12-08T03:04:26.413Z"
   },
-  "mintsoft-opensource/agent-gui": {
+  "mintsoft-opensource/agent-dash": {
     "url": "https://github.com/mintsoft-opensource/agent-dash",
     "description": "Cross-platform desktop dashboard for local Claude Code sessions, skills and agents (Tauri + Next.js)",
     "stars": 0,
     "forks": 0,
     "openIssues": 0,
     "license": "Apache-2.0",
-    "language": "TypeScript",
+    "language": "Rust",
     "languages": {
-      "TypeScript": 69413,
-      "Rust": 68114,
-      "CSS": 4869,
-      "JavaScript": 70
+      "Rust": 778686,
+      "TypeScript": 429872,
+      "CSS": 11079,
+      "JavaScript": 2072
     },
     "topics": [],
-    "pushedAt": "2026-12-05T10:37:37Z",
+    "pushedAt": "2026-12-08T02:53:14Z",
     "defaultBranch": "main",
     "latestRelease": {
-      "tag": "v0.0.1",
-      "url": "https://github.com/mintsoft-opensource/agent-dash/releases/tag/v0.0.1",
-      "publishedAt": "2026-12-05T10:44:28Z"
+      "tag": "v0.1.0",
+      "url": "https://github.com/mintsoft-opensource/agent-dash/releases/tag/v0.1.0",
+      "publishedAt": "2026-12-08T03:03:45Z"
     },
-    "syncedAt": "2026-12-05T12:55:21.772Z"
+    "syncedAt": "2026-12-08T03:04:27.033Z"
   },
   "mintsoft-opensource/pane-sticker": {
     "url": "https://github.com/mintsoft-opensource/pane-sticker",
@@ -127,6 +127,6 @@
       "url": "https://github.com/mintsoft-opensource/pane-sticker/releases/tag/v1.0.15",
       "publishedAt": "2026-11-19T13:57:07Z"
     },
-    "syncedAt": "2026-12-05T12:55:22.340Z"
+    "syncedAt": "2026-12-08T03:04:27.767Z"
   }
 }

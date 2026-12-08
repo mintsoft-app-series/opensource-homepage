@@ -57,9 +57,9 @@ export default {
       tagline: "Wieloplatformowy desktopowy interfejs graficzny dla menedżera procesów PM2 z logami na żywo",
       highlights: ["Tabela procesów, restart/stop i metryki działania w jednym miejscu", "Podgląd stdout/stderr na żywo z wyszukiwaniem i widokiem połączonym", "macOS · Windows · Linux"],
     },
-    "agent-gui": {
-      tagline: "Wszystkie lokalne sesje Claude Code w jednym oknie — status, tokeny, koszt oraz skille i agenci",
-      highlights: ["Status, tokeny i szacowany koszt każdej aktywnej sesji na żywo", "Sesje czekające na odpowiedź są wyróżnione, z osią czasu na żywo", "Porządkuj zainstalowane skille i agentów, z koszem i przywracaniem"],
+    "agent-dash": {
+      tagline: "Wszyscy lokalni agenci AI do kodowania w jednym oknie — Claude Code, Codex, Gemini i inni: sesje, tokeny, koszt i obciążenie systemu",
+      highlights: ["Status, kontekst i szacowany koszt na żywo, z alertem o oczekiwaniu na odpowiedź", "Użycie według dnia, projektu, modelu i agenta oraz wykresy CPU i pamięci", "Obsługuje 17 agentów, m.in. Claude Code, Codex, Gemini i Qwen"],
     },
     "pane-sticker": {
       tagline: "Nakładka, która opisuje każdy panel Windows Terminal jego prawdziwym katalogiem roboczym",

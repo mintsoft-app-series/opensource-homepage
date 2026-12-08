@@ -57,9 +57,9 @@ export default {
       tagline: "Uma interface de ambiente de trabalho multiplataforma para o gestor de processos PM2, com registos em tempo real",
       highlights: ["Tabela de processos, reinício/paragem e métricas de execução num relance", "Acompanhamento em tempo real de stdout/stderr com pesquisa e vista combinada", "macOS · Windows · Linux"],
     },
-    "agent-gui": {
-      tagline: "Todas as sessões locais do Claude Code numa janela — estado, tokens, custo, além de skills e agentes",
-      highlights: ["Estado, tokens e custo estimado ao vivo de cada sessão ativa", "Sessões à espera de resposta ficam em destaque, com linha do tempo ao vivo", "Organize skills e agentes instalados, com lixeira e restauração"],
+    "agent-dash": {
+      tagline: "Todos os agentes de programação com IA locais numa janela — Claude Code, Codex, Gemini e outros: sessões, tokens, custo e carga do sistema",
+      highlights: ["Estado, contexto e custo estimado ao vivo, com alertas de espera por resposta", "Uso por dia, projeto, modelo e agente, com gráficos de CPU e memória", "Suporta 17 agentes, incluindo Claude Code, Codex, Gemini e Qwen"],
     },
     "pane-sticker": {
       tagline: "Uma sobreposição que etiqueta cada painel do Windows Terminal com o seu verdadeiro diretório de trabalho",

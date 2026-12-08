@@ -57,9 +57,9 @@ export default {
       tagline: "Une interface de bureau multiplateforme pour le gestionnaire de processus PM2, avec journaux en direct",
       highlights: ["Tableau des processus, redémarrage/arrêt et métriques d'exécution en un coup d'œil", "Suivi en direct de stdout/stderr avec recherche et vue fusionnée", "macOS · Windows · Linux"],
     },
-    "agent-gui": {
-      tagline: "Toutes vos sessions Claude Code locales dans une fenêtre — état, tokens, coût, plus skills et agents",
-      highlights: ["État, tokens et coût estimé en direct pour chaque session active", "Les sessions en attente de réponse ressortent, avec une chronologie en direct", "Nettoyez skills et agents installés, avec corbeille et restauration"],
+    "agent-dash": {
+      tagline: "Tous vos agents de code IA locaux dans une fenêtre — Claude Code, Codex, Gemini et d'autres : sessions, tokens, coût et charge système",
+      highlights: ["État, contexte et coût estimé en direct, avec alertes d'attente de réponse", "Usage par jour, projet, modèle et agent, avec graphiques CPU et mémoire", "Prend en charge 17 agents dont Claude Code, Codex, Gemini et Qwen"],
     },
     "pane-sticker": {
       tagline: "Une surcouche qui étiquette chaque volet de Windows Terminal avec son véritable répertoire de travail",

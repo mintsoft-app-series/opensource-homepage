@@ -57,9 +57,9 @@ export default {
       tagline: "Een platformonafhankelijke desktop-GUI voor de PM2-procesmanager met live logs",
       highlights: ["Proceslijst, herstarten/stoppen en runtimestatistieken in één oogopslag", "Live stdout/stderr-tail met zoeken en samengevoegde weergave", "macOS · Windows · Linux"],
     },
-    "agent-gui": {
-      tagline: "Al je lokale Claude Code-sessies in één venster — status, tokens, kosten, plus skills en agents",
-      highlights: ["Live status, tokens en geschatte kosten van elke actieve sessie", "Sessies die op invoer wachten vallen op, met live tijdlijn per sessie", "Ruim geïnstalleerde skills en agents op, met prullenbak en herstel"],
+    "agent-dash": {
+      tagline: "Al je lokale AI-codeeragents in één venster — Claude Code, Codex, Gemini en meer: sessies, tokens, kosten en systeembelasting",
+      highlights: ["Live status, context en geschatte kosten, met melding bij wachten op invoer", "Gebruik per dag, project, model en agent, plus CPU- en geheugengrafieken", "Ondersteunt 17 agents, waaronder Claude Code, Codex, Gemini en Qwen"],
     },
     "pane-sticker": {
       tagline: "Een overlay die elk Windows Terminal-paneel labelt met de echte werkmap",

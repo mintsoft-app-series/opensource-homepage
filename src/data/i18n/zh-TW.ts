@@ -57,9 +57,9 @@ export default {
       tagline: "附即時記錄檔的 PM2 處理序管理跨平台桌面 GUI",
       highlights: ["處理序清單、重新啟動/停止與執行指標一目了然", "即時 stdout/stderr 記錄，支援搜尋與合併檢視", "macOS · Windows · Linux"],
     },
-    "agent-gui": {
-      tagline: "在一個視窗檢視所有本機 Claude Code 工作階段 — 狀態、Token、成本，以及技能與代理管理",
-      highlights: ["即時顯示所有執行中工作階段的狀態、Token 與估算成本", "突顯等待輸入的工作階段，並提供各工作階段的即時時間軸", "整理已安裝的技能與代理（資源回收筒與還原）"],
+    "agent-dash": {
+      tagline: "在一個視窗檢視 Claude Code、Codex、Gemini 等本機 AI 程式設計代理 — 工作階段、Token、成本與系統負載",
+      highlights: ["執行中工作階段的狀態、內容脈絡、估算成本與等待輸入通知", "依日期、專案、模型、代理統計用量，並提供 CPU 與記憶體圖表", "支援 Claude Code、Codex、Gemini、Qwen 等 17 種代理"],
     },
     "pane-sticker": {
       tagline: "在 Windows Terminal 的每個窗格上標示其實際工作目錄的浮動層",

@@ -57,9 +57,9 @@ export default {
       tagline: "Ett plattformsoberoende skrivbordsgränssnitt för processhanteraren PM2 med live-loggar",
       highlights: ["Processtabell, omstart/stopp och körningsmått på en blick", "Live-följning av stdout/stderr med sökning och sammanslagen vy", "macOS · Windows · Linux"],
     },
-    "agent-gui": {
-      tagline: "Alla lokala Claude Code-sessioner i ett fönster — status, tokens, kostnad samt skills och agenter",
-      highlights: ["Status, tokens och uppskattad kostnad för varje aktiv session i realtid", "Sessioner som väntar på svar sticker ut, med tidslinje i realtid", "Rensa installerade skills och agenter, med papperskorg och återställning"],
+    "agent-dash": {
+      tagline: "Alla lokala AI-kodagenter i ett fönster — Claude Code, Codex, Gemini med flera: sessioner, tokens, kostnad och systemlast",
+      highlights: ["Status, kontext och uppskattad kostnad i realtid, med avisering när svar väntas", "Användning per dag, projekt, modell och agent, plus CPU- och minnesgrafer", "Stöder 17 agenter, bland annat Claude Code, Codex, Gemini och Qwen"],
     },
     "pane-sticker": {
       tagline: "Ett överlägg som märker varje Windows Terminal-ruta med dess verkliga arbetskatalog",
