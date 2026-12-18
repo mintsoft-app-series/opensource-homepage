@@ -65,5 +65,9 @@ export default {
       tagline: "Lớp phủ gắn nhãn thư mục làm việc thực của từng pane trong Windows Terminal",
       highlights: ["Theo kịp việc chia, đổi kích thước và di chuyển pane theo thời gian thực", "Giữ nguyên thư mục gốc dự án kể cả khi agent như Claude Code nhảy qua các thư mục", "Một tệp .exe portable duy nhất"],
     },
+    "grid-dashboard": {
+      tagline: "Sắp xếp nhiều trang web trên lưới tự do và tự động làm mới từng ô — bảng điều khiển cho màn hình luôn bật",
+      highlights: ["Tùy ý số hàng và cột, gộp ô, kéo đường chia để đổi tỉ lệ", "Chu kỳ làm mới riêng cho từng ô với vòng đếm ngược và tự thử lại khi lỗi", "Xác thực HTTP, chứng chỉ tự ký và giữ trạng thái đăng nhập — macOS · Windows · Linux"],
+    },
   },
 } satisfies Dict;

@@ -65,5 +65,9 @@ export default {
       tagline: "Ein Overlay, das jedes Windows-Terminal-Pane mit seinem echten Arbeitsverzeichnis beschriftet",
       highlights: ["Folgt Teilungen, Größenänderungen und Verschiebungen live", "Bleibt auf dem Projektstamm, auch wenn Agenten wie Claude Code den Ordner wechseln", "Eine einzige portable .exe"],
     },
+    "grid-dashboard": {
+      tagline: "Beliebige Webseiten in einem freien Raster anordnen und jede einzeln automatisch aktualisieren — ein Dashboard für den Monitor, der immer läuft",
+      highlights: ["Zeilen und Spalten frei wählen, Zellen verbinden, Trennlinien ziehen", "Eigenes Aktualisierungsintervall pro Panel mit Countdown-Ring und automatischem Neuversuch bei Fehlern", "HTTP-Authentifizierung, selbstsignierte Zertifikate und dauerhafte Anmeldungen — macOS · Windows · Linux"],
+    },
   },
 } satisfies Dict;

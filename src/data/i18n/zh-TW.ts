@@ -65,5 +65,9 @@ export default {
       tagline: "在 Windows Terminal 的每個窗格上標示其實際工作目錄的浮動層",
       highlights: ["即時跟隨分割、縮放與移動", "即使 Claude Code 等代理程式切換目錄，也始終顯示專案根目錄", "單一檔案、免安裝的 .exe"],
     },
+    "grid-dashboard": {
+      tagline: "將多個網頁自由排列在網格中，每個面板獨立自動重新整理 — 適合常駐螢幕的監控儀表板",
+      highlights: ["自由設定列與欄、合併儲存格、拖曳分隔線調整比例", "每個面板獨立的重新整理間隔與倒數環，出錯時自動重試", "支援 HTTP 驗證、自簽憑證與登入狀態保持 — macOS · Windows · Linux"],
+    },
   },
 } satisfies Dict;

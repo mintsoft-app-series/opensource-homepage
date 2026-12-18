@@ -65,5 +65,9 @@ export default {
       tagline: "Peittokuva, joka merkitsee jokaisen Windows Terminal -ruudun sen todellisella työhakemistolla",
       highlights: ["Seuraa jakoja, koon muutoksia ja siirtoja reaaliaikaisesti", "Pysyy projektin juuressa, vaikka agentit kuten Claude Code vaihtavat kansiota", "Yksi kannettava .exe"],
     },
+    "grid-dashboard": {
+      tagline: "Aseta verkkosivut vapaaseen ruudukkoon ja päivitä jokainen paneeli automaattisesti — kojelauta aina päällä olevalle näytölle",
+      highlights: ["Vapaa rivi- ja sarakemäärä, solujen yhdistäminen, jakajien vetäminen", "Paneelikohtainen päivitysväli, lähtölaskentarengas ja automaattinen uusintayritys virheissä", "HTTP-todennus, itse allekirjoitetut varmenteet ja pysyvät kirjautumiset — macOS · Windows · Linux"],
+    },
   },
 } satisfies Dict;

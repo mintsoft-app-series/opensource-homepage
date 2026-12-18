@@ -65,6 +65,14 @@ export const projects: Project[] = [
     category: "devtool",
     tags: ["windows-terminal", "wpf", "csharp"],
   },
+  {
+    slug: "grid-dashboard",
+    repo: "mintsoft-opensource/grid-dashboard",
+    name: "Grid Dashboard",
+    status: "released",
+    category: "desktop",
+    tags: ["electron", "dashboard", "monitoring"],
+  },
 ];
 
 export const released = () => projects.filter((p) => p.status === "released");

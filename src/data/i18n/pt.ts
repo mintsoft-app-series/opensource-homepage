@@ -65,5 +65,9 @@ export default {
       tagline: "Uma sobreposição que etiqueta cada painel do Windows Terminal com o seu verdadeiro diretório de trabalho",
       highlights: ["Acompanha em tempo real divisões, redimensionamentos e movimentos", "Mantém-se na raiz do projeto mesmo quando agentes como o Claude Code mudam de pasta", "Um único .exe portátil"],
     },
+    "grid-dashboard": {
+      tagline: "Disponha páginas web numa grelha livre e atualize cada painel automaticamente — um painel de controlo para o ecrã que está sempre ligado",
+      highlights: ["Linhas e colunas à escolha, fusão de células e divisórias arrastáveis", "Intervalo de atualização por painel com anel de contagem decrescente e nova tentativa automática em caso de erro", "Autenticação HTTP, certificados autoassinados e sessões persistentes — macOS · Windows · Linux"],
+    },
   },
 } satisfies Dict;

@@ -65,5 +65,9 @@ export default {
       tagline: "Nakładka, która opisuje każdy panel Windows Terminal jego prawdziwym katalogiem roboczym",
       highlights: ["Na żywo śledzi podziały, zmiany rozmiaru i przesunięcia", "Pozostaje na katalogu głównym projektu, gdy agenci tacy jak Claude Code zmieniają foldery", "Pojedynczy przenośny plik .exe"],
     },
+    "grid-dashboard": {
+      tagline: "Rozmieść strony WWW na swobodnej siatce i odświeżaj każdą automatycznie — pulpit dla monitora, który zawsze jest włączony",
+      highlights: ["Dowolna liczba wierszy i kolumn, scalanie komórek, przeciąganie separatorów", "Osobny interwał odświeżania dla każdego panelu z pierścieniem odliczania i automatycznym ponowieniem po błędzie", "Uwierzytelnianie HTTP, certyfikaty z podpisem własnym i trwałe logowanie — macOS · Windows · Linux"],
+    },
   },
 } satisfies Dict;

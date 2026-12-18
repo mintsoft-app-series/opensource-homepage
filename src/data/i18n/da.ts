@@ -65,5 +65,9 @@ export default {
       tagline: "Et overlay, der mærker hvert Windows Terminal-panel med dets rigtige arbejdsmappe",
       highlights: ["Følger opdelinger, størrelsesændringer og flytninger live", "Bliver på projektroden, mens agenter som Claude Code skifter mappe", "Én enkelt bærbar .exe"],
     },
+    "grid-dashboard": {
+      tagline: "Placer websider i et frit gitter og opdater hvert panel automatisk — et dashboard til skærmen, der altid er tændt",
+      highlights: ["Frit antal rækker og kolonner, flet celler, træk i skillelinjerne", "Eget opdateringsinterval pr. panel med nedtællingsring og automatisk genforsøg ved fejl", "HTTP-godkendelse, selvsignerede certifikater og vedvarende logins — macOS · Windows · Linux"],
+    },
   },
 } satisfies Dict;

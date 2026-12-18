@@ -65,5 +65,9 @@ export default {
       tagline: "Překryv, který popíše každý panel Windows Terminal jeho skutečným pracovním adresářem",
       highlights: ["Živě sleduje rozdělení, změny velikosti i přesuny", "Zůstává na kořeni projektu, i když agenti jako Claude Code přeskakují mezi složkami", "Jediný přenosný soubor .exe"],
     },
+    "grid-dashboard": {
+      tagline: "Rozmístěte webové stránky do volné mřížky a každou automaticky obnovujte — přehledový panel pro monitor, který stále běží",
+      highlights: ["Libovolný počet řádků a sloupců, slučování buněk, přetahování oddělovačů", "Vlastní interval obnovení pro každý panel s odpočítávacím kroužkem a automatickým opakováním při chybě", "HTTP ověřování, certifikáty s vlastním podpisem a trvalé přihlášení — macOS · Windows · Linux"],
+    },
   },
 } satisfies Dict;

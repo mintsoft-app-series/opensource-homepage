@@ -65,5 +65,9 @@ export default {
       tagline: "Un overlay che etichetta ogni riquadro di Windows Terminal con la sua vera directory di lavoro",
       highlights: ["Segue in tempo reale divisioni, ridimensionamenti e spostamenti", "Resta sulla radice del progetto anche quando agenti come Claude Code cambiano cartella", "Un unico .exe portatile"],
     },
+    "grid-dashboard": {
+      tagline: "Disponi pagine web in una griglia libera e aggiorna ciascuna automaticamente — una dashboard per il monitor sempre acceso",
+      highlights: ["Righe e colonne libere, unione di celle, divisori trascinabili", "Intervallo di aggiornamento per pannello con anello del conto alla rovescia e nuovo tentativo automatico in caso di errore", "Autenticazione HTTP, certificati autofirmati e accessi persistenti — macOS · Windows · Linux"],
+    },
   },
 } satisfies Dict;

@@ -65,5 +65,9 @@ export default {
       tagline: "Une surcouche qui étiquette chaque volet de Windows Terminal avec son véritable répertoire de travail",
       highlights: ["Suit en direct les divisions, redimensionnements et déplacements", "Reste sur la racine du projet même quand des agents comme Claude Code changent de dossier", "Un seul .exe portable"],
     },
+    "grid-dashboard": {
+      tagline: "Disposez des pages web sur une grille libre et actualisez chacune automatiquement — un tableau de bord pour l'écran toujours allumé",
+      highlights: ["Lignes et colonnes libres, fusion de cellules, séparateurs à faire glisser", "Intervalle d'actualisation par panneau avec anneau de compte à rebours et nouvelle tentative automatique en cas d'erreur", "Authentification HTTP, certificats auto-signés et sessions conservées — macOS · Windows · Linux"],
+    },
   },
 } satisfies Dict;

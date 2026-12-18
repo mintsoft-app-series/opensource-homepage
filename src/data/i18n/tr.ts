@@ -65,5 +65,9 @@ export default {
       tagline: "Windows Terminal'in her bölmesine gerçek çalışma dizinini yazan bir bindirme",
       highlights: ["Bölme, yeniden boyutlandırma ve taşımayı canlı takip eder", "Claude Code gibi ajanlar klasörler arasında gezinse de proje kökünde kalır", "Tek bir taşınabilir .exe"],
     },
+    "grid-dashboard": {
+      tagline: "Web sayfalarını serbest bir ızgaraya yerleştirin ve her birini otomatik yenileyin — sürekli açık duran monitör için bir pano",
+      highlights: ["Serbest satır ve sütun sayısı, hücre birleştirme, ayırıcıları sürükleme", "Panel başına yenileme aralığı, geri sayım halkası ve hatada otomatik yeniden deneme", "HTTP kimlik doğrulama, kendinden imzalı sertifikalar ve kalıcı oturumlar — macOS · Windows · Linux"],
+    },
   },
 } satisfies Dict;

@@ -65,5 +65,9 @@ export default {
       tagline: "在 Windows Terminal 的每个窗格上标注其真实工作目录的悬浮层",
       highlights: ["实时跟随拆分、缩放和移动", "即使 Claude Code 等智能体切换目录，也始终显示项目根目录", "单文件免安装 .exe"],
     },
+    "grid-dashboard": {
+      tagline: "将多个网页自由排布在网格中，每个面板独立自动刷新 — 适合常驻显示器的监控看板",
+      highlights: ["自由设置行列、合并单元格、拖动分隔线调整比例", "每个面板单独的刷新间隔与倒计时环，出错自动重试", "支持 HTTP 认证、自签名证书与登录状态保持 — macOS · Windows · Linux"],
+    },
   },
 } satisfies Dict;

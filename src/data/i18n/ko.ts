@@ -65,5 +65,9 @@ export default {
       tagline: "Windows Terminal 의 모든 분할 창에 실제 작업 폴더를 붙여 주는 오버레이",
       highlights: ["분할·크기 변경·이동을 실시간 추적", "Claude Code 같은 에이전트가 폴더를 옮겨도 프로젝트 루트 유지", "설치 없이 실행하는 단일 .exe"],
     },
+    "grid-dashboard": {
+      tagline: "여러 웹페이지를 자유 격자에 배치하고 칸마다 자동 새로고침 — 모니터에 켜 두는 관제 대시보드",
+      highlights: ["행·열 자유 조절, 칸 합치기, 경계선을 끌어 비율 조절", "칸별 새로고침 주기와 남은 시간 링, 오류 시 자동 재시도", "HTTP 인증·자체 서명 인증서·로그인 유지 — macOS · Windows · Linux"],
+    },
   },
 } satisfies Dict;

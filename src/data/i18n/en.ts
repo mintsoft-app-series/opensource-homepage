@@ -65,5 +65,9 @@ export default {
       tagline: "An overlay that labels every Windows Terminal pane with its real working directory",
       highlights: ["Follows splits, resizes and moves live", "Stays on the project root while agents like Claude Code hop folders", "Single portable .exe"],
     },
+    "grid-dashboard": {
+      tagline: "Pin any web pages to a free-form grid and auto-refresh each one — a wall dashboard for the monitor you keep open",
+      highlights: ["Any rows and columns, merged cells, drag dividers to resize", "Per-panel refresh interval with a countdown ring and automatic retry on errors", "HTTP auth, self-signed certificates and persistent logins — macOS · Windows · Linux"],
+    },
   },
 } satisfies Dict;

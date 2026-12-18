@@ -65,5 +65,9 @@ export default {
       tagline: "Overlay yang melabeli setiap pane Windows Terminal dengan direktori kerja aslinya",
       highlights: ["Mengikuti pemisahan, perubahan ukuran, dan perpindahan secara langsung", "Tetap di root proyek saat agen seperti Claude Code berpindah folder", "Satu berkas .exe portabel"],
     },
+    "grid-dashboard": {
+      tagline: "Susun halaman web di grid bebas dan muat ulang setiap panel secara otomatis — dasbor untuk monitor yang selalu menyala",
+      highlights: ["Jumlah baris dan kolom bebas, gabungkan sel, seret pembatas untuk mengubah rasio", "Interval muat ulang per panel dengan cincin hitung mundur dan coba ulang otomatis saat galat", "Autentikasi HTTP, sertifikat swatanda tangan, dan login tetap tersimpan — macOS · Windows · Linux"],
+    },
   },
 } satisfies Dict;

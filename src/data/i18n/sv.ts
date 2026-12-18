@@ -65,5 +65,9 @@ export default {
       tagline: "Ett överlägg som märker varje Windows Terminal-ruta med dess verkliga arbetskatalog",
       highlights: ["Följer delningar, storleksändringar och flyttar live", "Stannar på projektroten medan agenter som Claude Code hoppar mellan mappar", "En enda portabel .exe"],
     },
+    "grid-dashboard": {
+      tagline: "Placera webbsidor i ett fritt rutnät och uppdatera varje panel automatiskt — en instrumentpanel för skärmen som alltid är på",
+      highlights: ["Valfritt antal rader och kolumner, sammanfoga celler, dra i avdelarna", "Eget uppdateringsintervall per panel med nedräkningsring och automatiskt nytt försök vid fel", "HTTP-autentisering, självsignerade certifikat och bestående inloggningar — macOS · Windows · Linux"],
+    },
   },
 } satisfies Dict;

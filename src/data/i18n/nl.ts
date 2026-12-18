@@ -65,5 +65,9 @@ export default {
       tagline: "Een overlay die elk Windows Terminal-paneel labelt met de echte werkmap",
       highlights: ["Volgt splitsen, formaat wijzigen en verplaatsen live", "Blijft op de projectroot staan terwijl agents zoals Claude Code van map wisselen", "Eén draagbare .exe"],
     },
+    "grid-dashboard": {
+      tagline: "Zet webpagina's in een vrij raster en ververs elk paneel automatisch — een dashboard voor de monitor die altijd aan staat",
+      highlights: ["Vrij aantal rijen en kolommen, cellen samenvoegen, scheidingslijnen verslepen", "Eigen verversingsinterval per paneel met aftelring en automatisch opnieuw proberen bij fouten", "HTTP-authenticatie, zelfondertekende certificaten en blijvende aanmeldingen — macOS · Windows · Linux"],
+    },
   },
 } satisfies Dict;
