@@ -69,5 +69,9 @@ export default {
       tagline: "Rozmieść strony WWW na swobodnej siatce i odświeżaj każdą automatycznie — pulpit dla monitora, który zawsze jest włączony",
       highlights: ["Dowolna liczba wierszy i kolumn, scalanie komórek, przeciąganie separatorów", "Osobny interwał odświeżania dla każdego panelu z pierścieniem odliczania i automatycznym ponowieniem po błędzie", "Uwierzytelnianie HTTP, certyfikaty z podpisem własnym i trwałe logowanie — macOS · Windows · Linux"],
     },
+    "multi-chat": {
+      tagline: "Zapytaj raz, a kilka CLI do programowania z AI odpowie obok siebie — Claude Code, Codex, Gemini CLI, Qwen Code i 12 innych",
+      highlights: ["Wyślij jedno pytanie do wybranych agentów, porównaj odpowiedzi obok siebie i dopytuj każdego osobno", "Wiele zapisanych rozmów w projekcie — zmieniaj rozmowę lub projekt, gdy odpowiedzi wciąż napływają", "Tylko odczyt, edycja lub pełna automatyczna zgoda; klucze API w systemowym magazynie poświadczeń — interfejs po koreańsku · macOS · Windows · Linux"],
+    },
   },
 } satisfies Dict;

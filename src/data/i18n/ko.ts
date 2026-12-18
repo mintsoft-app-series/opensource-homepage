@@ -69,5 +69,9 @@ export default {
       tagline: "여러 웹페이지를 자유 격자에 배치하고 칸마다 자동 새로고침 — 모니터에 켜 두는 관제 대시보드",
       highlights: ["행·열 자유 조절, 칸 합치기, 경계선을 끌어 비율 조절", "칸별 새로고침 주기와 남은 시간 링, 오류 시 자동 재시도", "HTTP 인증·자체 서명 인증서·로그인 유지 — macOS · Windows · Linux"],
     },
+    "multi-chat": {
+      tagline: "한 번 물으면 여러 AI 코딩 CLI 가 나란히 답하는 데스크톱 앱 — Claude Code·Codex·Gemini CLI·Qwen Code 등 16종",
+      highlights: ["고른 에이전트에 한 번에 질문하고 칸마다 나란히 비교, 칸별로 이어서 묻기", "프로젝트마다 여러 대화 저장 — 응답 중에도 다른 대화·프로젝트로 이동", "읽기 전용·편집 허용·전체 승인 권한, API 키는 OS 자격 증명 저장소에 — macOS · Windows · Linux"],
+    },
   },
 } satisfies Dict;

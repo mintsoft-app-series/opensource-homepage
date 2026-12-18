@@ -69,5 +69,9 @@ export default {
       tagline: "将多个网页自由排布在网格中，每个面板独立自动刷新 — 适合常驻显示器的监控看板",
       highlights: ["自由设置行列、合并单元格、拖动分隔线调整比例", "每个面板单独的刷新间隔与倒计时环，出错自动重试", "支持 HTTP 认证、自签名证书与登录状态保持 — macOS · Windows · Linux"],
     },
+    "multi-chat": {
+      tagline: "问一次，多个 AI 编程 CLI 并排作答的桌面应用 — Claude Code、Codex、Gemini CLI、Qwen Code 等 16 种",
+      highlights: ["一次向所选智能体提问，并排比较回答，再分别追问", "每个项目保存多个对话 — 回答进行中也能切换对话或项目", "只读、允许编辑、全自动批准三种权限，API 密钥存于系统凭据库 — 韩语界面 · macOS · Windows · Linux"],
+    },
   },
 } satisfies Dict;

@@ -1,6 +1,6 @@
 import type { Category } from "../projects";
 
-export type ProjectSlug = "notikit" | "btop-gui" | "pm2-gui" | "agent-dash" | "pane-sticker" | "grid-dashboard";
+export type ProjectSlug = "notikit" | "btop-gui" | "pm2-gui" | "agent-dash" | "pane-sticker" | "grid-dashboard" | "multi-chat";
 export interface ProjectCopy { tagline: string; highlights: [string, string, string] }
 
 /** 언어별 사전의 모양. 모든 언어 파일이 이 타입을 빠짐없이 채운다. */

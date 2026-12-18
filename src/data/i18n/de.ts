@@ -69,5 +69,9 @@ export default {
       tagline: "Beliebige Webseiten in einem freien Raster anordnen und jede einzeln automatisch aktualisieren — ein Dashboard für den Monitor, der immer läuft",
       highlights: ["Zeilen und Spalten frei wählen, Zellen verbinden, Trennlinien ziehen", "Eigenes Aktualisierungsintervall pro Panel mit Countdown-Ring und automatischem Neuversuch bei Fehlern", "HTTP-Authentifizierung, selbstsignierte Zertifikate und dauerhafte Anmeldungen — macOS · Windows · Linux"],
     },
+    "multi-chat": {
+      tagline: "Einmal fragen, mehrere KI-Coding-CLIs antworten nebeneinander — Claude Code, Codex, Gemini CLI, Qwen Code und 12 weitere",
+      highlights: ["Eine Frage an die gewählten Agenten senden, Antworten nebeneinander vergleichen, bei jedem einzeln nachfragen", "Mehrere gespeicherte Chats pro Projekt — Chat oder Projekt wechseln, während Antworten noch laufen", "Nur lesen, Bearbeiten oder volle Freigabe; API-Schlüssel im Anmeldespeicher des Systems — koreanische Oberfläche · macOS · Windows · Linux"],
+    },
   },
 } satisfies Dict;

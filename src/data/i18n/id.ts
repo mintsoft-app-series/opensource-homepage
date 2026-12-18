@@ -69,5 +69,9 @@ export default {
       tagline: "Susun halaman web di grid bebas dan muat ulang setiap panel secara otomatis — dasbor untuk monitor yang selalu menyala",
       highlights: ["Jumlah baris dan kolom bebas, gabungkan sel, seret pembatas untuk mengubah rasio", "Interval muat ulang per panel dengan cincin hitung mundur dan coba ulang otomatis saat galat", "Autentikasi HTTP, sertifikat swatanda tangan, dan login tetap tersimpan — macOS · Windows · Linux"],
     },
+    "multi-chat": {
+      tagline: "Bertanya sekali, beberapa CLI coding AI menjawab berdampingan — Claude Code, Codex, Gemini CLI, Qwen Code, dan 12 lainnya",
+      highlights: ["Kirim satu pertanyaan ke agen pilihan, bandingkan jawaban berdampingan, lalu lanjutkan dengan masing-masing", "Beberapa percakapan tersimpan per proyek — pindah percakapan atau proyek saat jawaban masih mengalir", "Izin hanya-baca, edit, atau persetujuan otomatis penuh; kunci API di penyimpanan kredensial sistem — antarmuka bahasa Korea · macOS · Windows · Linux"],
+    },
   },
 } satisfies Dict;

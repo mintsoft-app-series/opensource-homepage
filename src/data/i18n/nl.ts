@@ -69,5 +69,9 @@ export default {
       tagline: "Zet webpagina's in een vrij raster en ververs elk paneel automatisch — een dashboard voor de monitor die altijd aan staat",
       highlights: ["Vrij aantal rijen en kolommen, cellen samenvoegen, scheidingslijnen verslepen", "Eigen verversingsinterval per paneel met aftelring en automatisch opnieuw proberen bij fouten", "HTTP-authenticatie, zelfondertekende certificaten en blijvende aanmeldingen — macOS · Windows · Linux"],
     },
+    "multi-chat": {
+      tagline: "Eén keer vragen, meerdere AI-codeer-CLI's antwoorden naast elkaar — Claude Code, Codex, Gemini CLI, Qwen Code en 12 meer",
+      highlights: ["Stuur één vraag naar de gekozen agents, vergelijk de antwoorden naast elkaar en vraag bij elk door", "Meerdere opgeslagen gesprekken per project — wissel van gesprek of project terwijl antwoorden nog binnenkomen", "Alleen lezen, bewerken of volledige goedkeuring; API-sleutels in de referentieopslag van het systeem — Koreaanse interface · macOS · Windows · Linux"],
+    },
   },
 } satisfies Dict;

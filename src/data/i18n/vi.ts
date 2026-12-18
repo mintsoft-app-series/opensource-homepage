@@ -69,5 +69,9 @@ export default {
       tagline: "Sắp xếp nhiều trang web trên lưới tự do và tự động làm mới từng ô — bảng điều khiển cho màn hình luôn bật",
       highlights: ["Tùy ý số hàng và cột, gộp ô, kéo đường chia để đổi tỉ lệ", "Chu kỳ làm mới riêng cho từng ô với vòng đếm ngược và tự thử lại khi lỗi", "Xác thực HTTP, chứng chỉ tự ký và giữ trạng thái đăng nhập — macOS · Windows · Linux"],
     },
+    "multi-chat": {
+      tagline: "Hỏi một lần, nhiều CLI lập trình AI trả lời song song — Claude Code, Codex, Gemini CLI, Qwen Code và 12 công cụ khác",
+      highlights: ["Gửi một câu hỏi tới các agent đã chọn, so sánh câu trả lời song song và hỏi tiếp từng agent", "Nhiều cuộc trò chuyện được lưu cho mỗi dự án — chuyển cuộc trò chuyện hoặc dự án ngay cả khi câu trả lời vẫn đang đến", "Quyền chỉ đọc, chỉnh sửa hoặc tự động duyệt toàn bộ; khóa API nằm trong kho thông tin xác thực của hệ thống — giao diện tiếng Hàn · macOS · Windows · Linux"],
+    },
   },
 } satisfies Dict;

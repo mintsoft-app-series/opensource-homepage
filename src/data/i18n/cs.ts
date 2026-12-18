@@ -69,5 +69,9 @@ export default {
       tagline: "Rozmístěte webové stránky do volné mřížky a každou automaticky obnovujte — přehledový panel pro monitor, který stále běží",
       highlights: ["Libovolný počet řádků a sloupců, slučování buněk, přetahování oddělovačů", "Vlastní interval obnovení pro každý panel s odpočítávacím kroužkem a automatickým opakováním při chybě", "HTTP ověřování, certifikáty s vlastním podpisem a trvalé přihlášení — macOS · Windows · Linux"],
     },
+    "multi-chat": {
+      tagline: "Zeptejte se jednou a několik AI CLI pro programování odpoví vedle sebe — Claude Code, Codex, Gemini CLI, Qwen Code a dalších 12",
+      highlights: ["Pošlete jednu otázku vybraným agentům, porovnejte odpovědi vedle sebe a pokračujte s každým zvlášť", "Více uložených konverzací v každém projektu — přepínejte konverzace i projekty, i když odpovědi ještě běží", "Jen čtení, úpravy nebo plné schválení; klíče API v systémovém úložišti přihlašovacích údajů — korejské rozhraní · macOS · Windows · Linux"],
+    },
   },
 } satisfies Dict;

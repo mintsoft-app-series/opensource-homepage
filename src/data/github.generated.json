@@ -26,7 +26,7 @@
     "pushedAt": "2026-10-12T02:19:32Z",
     "defaultBranch": "master",
     "latestRelease": null,
-    "syncedAt": "2026-12-18T07:16:31.063Z"
+    "syncedAt": "2026-12-18T10:30:10.928Z"
   },
   "mintsoft-opensource/btop-gui": {
     "url": "https://github.com/mintsoft-opensource/btop-gui",
@@ -50,7 +50,7 @@
       "url": "https://github.com/mintsoft-opensource/btop-gui/releases/tag/v0.0.1",
       "publishedAt": "2026-11-14T10:02:49Z"
     },
-    "syncedAt": "2026-12-18T07:16:31.677Z"
+    "syncedAt": "2026-12-18T10:30:11.779Z"
   },
   "mintsoft-opensource/pm2-gui": {
     "url": "https://github.com/mintsoft-opensource/pm2-gui",
@@ -74,7 +74,7 @@
       "url": "https://github.com/mintsoft-opensource/pm2-gui/releases/tag/v0.0.1",
       "publishedAt": "2026-11-15T04:58:27Z"
     },
-    "syncedAt": "2026-12-18T07:16:32.304Z"
+    "syncedAt": "2026-12-18T10:30:12.786Z"
   },
   "mintsoft-opensource/agent-dash": {
     "url": "https://github.com/mintsoft-opensource/agent-dash",
@@ -98,7 +98,7 @@
       "url": "https://github.com/mintsoft-opensource/agent-dash/releases/tag/v0.3.0",
       "publishedAt": "2026-12-18T04:09:21Z"
     },
-    "syncedAt": "2026-12-18T07:16:32.896Z"
+    "syncedAt": "2026-12-18T10:30:13.716Z"
   },
   "mintsoft-opensource/pane-sticker": {
     "url": "https://github.com/mintsoft-opensource/pane-sticker",
@@ -127,7 +127,7 @@
       "url": "https://github.com/mintsoft-opensource/pane-sticker/releases/tag/v1.0.15",
       "publishedAt": "2026-11-19T13:57:07Z"
     },
-    "syncedAt": "2026-12-18T07:16:33.500Z"
+    "syncedAt": "2026-12-18T10:30:14.619Z"
   },
   "mintsoft-opensource/grid-dashboard": {
     "url": "https://github.com/mintsoft-opensource/grid-dashboard",
@@ -143,13 +143,37 @@
       "HTML": 715
     },
     "topics": [],
-    "pushedAt": "2026-12-18T07:14:19Z",
+    "pushedAt": "2026-12-18T07:19:11Z",
     "defaultBranch": "main",
     "latestRelease": {
       "tag": "v0.0.1",
       "url": "https://github.com/mintsoft-opensource/grid-dashboard/releases/tag/v0.0.1",
       "publishedAt": "2026-12-18T06:23:41Z"
     },
-    "syncedAt": "2026-12-18T07:16:34.109Z"
+    "syncedAt": "2026-12-18T10:30:15.498Z"
+  },
+  "mintsoft-opensource/multi-chat": {
+    "url": "https://github.com/mintsoft-opensource/multi-chat",
+    "description": "Claude Code·Codex·Gemini CLI·Qwen Code 등 여러 AI 코딩 CLI 에 한 번에 질문하고 답을 나란히 비교하는 데스크톱 앱 (Tauri + Next.js)",
+    "stars": 0,
+    "forks": 0,
+    "openIssues": 0,
+    "license": "Apache-2.0",
+    "language": "TypeScript",
+    "languages": {
+      "TypeScript": 362187,
+      "Rust": 39717,
+      "CSS": 5671,
+      "JavaScript": 87
+    },
+    "topics": [],
+    "pushedAt": "2026-12-18T10:23:03Z",
+    "defaultBranch": "main",
+    "latestRelease": {
+      "tag": "v0.0.1",
+      "url": "https://github.com/mintsoft-opensource/multi-chat/releases/tag/v0.0.1",
+      "publishedAt": "2026-12-18T10:29:43Z"
+    },
+    "syncedAt": "2026-12-18T10:30:16.332Z"
   }
 }

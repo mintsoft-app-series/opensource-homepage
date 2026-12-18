@@ -69,5 +69,9 @@ export default {
       tagline: "Placera webbsidor i ett fritt rutnät och uppdatera varje panel automatiskt — en instrumentpanel för skärmen som alltid är på",
       highlights: ["Valfritt antal rader och kolumner, sammanfoga celler, dra i avdelarna", "Eget uppdateringsintervall per panel med nedräkningsring och automatiskt nytt försök vid fel", "HTTP-autentisering, självsignerade certifikat och bestående inloggningar — macOS · Windows · Linux"],
     },
+    "multi-chat": {
+      tagline: "Fråga en gång så svarar flera AI-kod-CLI:er sida vid sida — Claude Code, Codex, Gemini CLI, Qwen Code och 12 till",
+      highlights: ["Skicka en fråga till valda agenter, jämför svaren sida vid sida och följ upp med var och en", "Flera sparade chattar per projekt — byt chatt eller projekt medan svaren fortfarande strömmar in", "Skrivskyddat, redigering eller full automatisk godkänning; API-nycklar i systemets nyckelring — koreanskt gränssnitt · macOS · Windows · Linux"],
+    },
   },
 } satisfies Dict;

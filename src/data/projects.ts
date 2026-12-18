@@ -73,6 +73,14 @@ export const projects: Project[] = [
     category: "desktop",
     tags: ["electron", "dashboard", "monitoring"],
   },
+  {
+    slug: "multi-chat",
+    repo: "mintsoft-opensource/multi-chat",
+    name: "Multi Chat",
+    status: "released",
+    category: "desktop",
+    tags: ["tauri", "ai-agents", "cli"],
+  },
 ];
 
 export const released = () => projects.filter((p) => p.status === "released");

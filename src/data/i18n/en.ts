@@ -69,5 +69,9 @@ export default {
       tagline: "Pin any web pages to a free-form grid and auto-refresh each one — a wall dashboard for the monitor you keep open",
       highlights: ["Any rows and columns, merged cells, drag dividers to resize", "Per-panel refresh interval with a countdown ring and automatic retry on errors", "HTTP auth, self-signed certificates and persistent logins — macOS · Windows · Linux"],
     },
+    "multi-chat": {
+      tagline: "Ask once and several AI coding CLIs answer side by side — Claude Code, Codex, Gemini CLI, Qwen Code and 12 more",
+      highlights: ["Send one question to the agents you pick, compare the answers side by side, follow up with each", "Several saved chats per project — switch chats or projects while answers are still streaming", "Read-only, edit or full-auto permissions; API keys in the OS credential store — Korean UI · macOS · Windows · Linux"],
+    },
   },
 } satisfies Dict;

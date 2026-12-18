@@ -69,5 +69,9 @@ export default {
       tagline: "Aseta verkkosivut vapaaseen ruudukkoon ja päivitä jokainen paneeli automaattisesti — kojelauta aina päällä olevalle näytölle",
       highlights: ["Vapaa rivi- ja sarakemäärä, solujen yhdistäminen, jakajien vetäminen", "Paneelikohtainen päivitysväli, lähtölaskentarengas ja automaattinen uusintayritys virheissä", "HTTP-todennus, itse allekirjoitetut varmenteet ja pysyvät kirjautumiset — macOS · Windows · Linux"],
     },
+    "multi-chat": {
+      tagline: "Kysy kerran, ja useampi tekoälykoodauksen CLI vastaa rinnakkain — Claude Code, Codex, Gemini CLI, Qwen Code ja 12 muuta",
+      highlights: ["Lähetä yksi kysymys valituille agenteille, vertaa vastauksia rinnakkain ja jatka kunkin kanssa erikseen", "Useita tallennettuja keskusteluja projektia kohden — vaihda keskustelua tai projektia vastausten vielä tullessa", "Vain luku, muokkaus tai täysi hyväksyntä; API-avaimet järjestelmän tunnistetietovarastossa — koreankielinen käyttöliittymä · macOS · Windows · Linux"],
+    },
   },
 } satisfies Dict;

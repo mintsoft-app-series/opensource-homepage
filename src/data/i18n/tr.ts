@@ -69,5 +69,9 @@ export default {
       tagline: "Web sayfalarını serbest bir ızgaraya yerleştirin ve her birini otomatik yenileyin — sürekli açık duran monitör için bir pano",
       highlights: ["Serbest satır ve sütun sayısı, hücre birleştirme, ayırıcıları sürükleme", "Panel başına yenileme aralığı, geri sayım halkası ve hatada otomatik yeniden deneme", "HTTP kimlik doğrulama, kendinden imzalı sertifikalar ve kalıcı oturumlar — macOS · Windows · Linux"],
     },
+    "multi-chat": {
+      tagline: "Bir kez sorun, birden çok yapay zekâ kodlama CLI'ı yan yana yanıtlasın — Claude Code, Codex, Gemini CLI, Qwen Code ve 12 tane daha",
+      highlights: ["Seçtiğiniz ajanlara tek soru gönderin, yanıtları yan yana karşılaştırın, her biriyle ayrıca devam edin", "Proje başına birden çok kayıtlı sohbet — yanıtlar akarken bile sohbet veya proje değiştirin", "Salt okunur, düzenleme veya tam otomatik onay; API anahtarları sistemin kimlik bilgisi deposunda — Korece arayüz · macOS · Windows · Linux"],
+    },
   },
 } satisfies Dict;

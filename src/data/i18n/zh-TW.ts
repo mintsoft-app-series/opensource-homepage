@@ -69,5 +69,9 @@ export default {
       tagline: "將多個網頁自由排列在網格中，每個面板獨立自動重新整理 — 適合常駐螢幕的監控儀表板",
       highlights: ["自由設定列與欄、合併儲存格、拖曳分隔線調整比例", "每個面板獨立的重新整理間隔與倒數環，出錯時自動重試", "支援 HTTP 驗證、自簽憑證與登入狀態保持 — macOS · Windows · Linux"],
     },
+    "multi-chat": {
+      tagline: "問一次，多個 AI 程式設計 CLI 並排作答的桌面應用 — Claude Code、Codex、Gemini CLI、Qwen Code 等 16 種",
+      highlights: ["一次向選定的代理提問，並排比較回答，再分別追問", "每個專案儲存多個對話 — 回答進行中也能切換對話或專案", "唯讀、允許編輯、全自動核准三種權限，API 金鑰存放於系統認證儲存區 — 韓文介面 · macOS · Windows · Linux"],
+    },
   },
 } satisfies Dict;

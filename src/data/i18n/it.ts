@@ -69,5 +69,9 @@ export default {
       tagline: "Disponi pagine web in una griglia libera e aggiorna ciascuna automaticamente — una dashboard per il monitor sempre acceso",
       highlights: ["Righe e colonne libere, unione di celle, divisori trascinabili", "Intervallo di aggiornamento per pannello con anello del conto alla rovescia e nuovo tentativo automatico in caso di errore", "Autenticazione HTTP, certificati autofirmati e accessi persistenti — macOS · Windows · Linux"],
     },
+    "multi-chat": {
+      tagline: "Chiedi una volta e più CLI di programmazione IA rispondono fianco a fianco — Claude Code, Codex, Gemini CLI, Qwen Code e altri 12",
+      highlights: ["Invia una domanda agli agenti scelti, confronta le risposte fianco a fianco e prosegui con ciascuno", "Più conversazioni salvate per progetto — cambia conversazione o progetto mentre le risposte arrivano ancora", "Permessi di sola lettura, modifica o approvazione totale; chiavi API nell'archivio credenziali del sistema — interfaccia in coreano · macOS · Windows · Linux"],
+    },
   },
 } satisfies Dict;
