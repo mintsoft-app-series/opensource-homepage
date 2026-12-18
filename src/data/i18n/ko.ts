@@ -59,7 +59,7 @@ export default {
     },
     "agent-dash": {
       tagline: "Claude Code·Codex·Gemini 등 로컬 AI 코딩 에이전트를 한 화면에서 — 세션·토큰·비용·시스템 부하",
-      highlights: ["실행 중 세션의 상태·컨텍스트·추정 비용과 입력 대기 알림", "일·프로젝트·모델·에이전트별 사용량과 CPU·메모리 그래프", "Claude Code·Codex·Gemini·Qwen 등 17종 에이전트 지원"],
+      highlights: ["실행 중 세션의 상태·컨텍스트·추정 비용과 입력 대기 알림", "일·프로젝트·모델·에이전트별 사용량 — 눌러서 필터, 단가 직접 수정, CSV 내보내기", "Claude Code·Codex·Gemini·Qwen 등 17종 에이전트 지원"],
     },
     "pane-sticker": {
       tagline: "Windows Terminal 의 모든 분할 창에 실제 작업 폴더를 붙여 주는 오버레이",

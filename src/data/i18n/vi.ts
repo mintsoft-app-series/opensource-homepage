@@ -59,7 +59,7 @@ export default {
     },
     "agent-dash": {
       tagline: "Mọi agent lập trình AI cục bộ trong một cửa sổ — Claude Code, Codex, Gemini và hơn thế: phiên, token, chi phí và tải hệ thống",
-      highlights: ["Trạng thái, ngữ cảnh và chi phí ước tính trực tiếp, kèm cảnh báo chờ nhập", "Mức dùng theo ngày, dự án, mô hình và agent, cùng biểu đồ CPU và bộ nhớ", "Hỗ trợ 17 agent gồm Claude Code, Codex, Gemini và Qwen"],
+      highlights: ["Trạng thái, ngữ cảnh và chi phí ước tính trực tiếp, kèm cảnh báo chờ nhập", "Mức sử dụng theo ngày, dự án, mô hình và tác tử — lọc bằng một cú nhấp, tự chỉnh giá, xuất CSV", "Hỗ trợ 17 agent gồm Claude Code, Codex, Gemini và Qwen"],
     },
     "pane-sticker": {
       tagline: "Lớp phủ gắn nhãn thư mục làm việc thực của từng pane trong Windows Terminal",

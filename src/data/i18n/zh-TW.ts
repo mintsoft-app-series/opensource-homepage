@@ -59,7 +59,7 @@ export default {
     },
     "agent-dash": {
       tagline: "在一個視窗檢視 Claude Code、Codex、Gemini 等本機 AI 程式設計代理 — 工作階段、Token、成本與系統負載",
-      highlights: ["執行中工作階段的狀態、內容脈絡、估算成本與等待輸入通知", "依日期、專案、模型、代理統計用量，並提供 CPU 與記憶體圖表", "支援 Claude Code、Codex、Gemini、Qwen 等 17 種代理"],
+      highlights: ["執行中工作階段的狀態、內容脈絡、估算成本與等待輸入通知", "依日、專案、模型、代理統計用量 — 點選篩選、自訂單價、匯出 CSV", "支援 Claude Code、Codex、Gemini、Qwen 等 17 種代理"],
     },
     "pane-sticker": {
       tagline: "在 Windows Terminal 的每個窗格上標示其實際工作目錄的浮動層",

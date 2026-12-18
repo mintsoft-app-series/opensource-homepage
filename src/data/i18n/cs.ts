@@ -59,7 +59,7 @@ export default {
     },
     "agent-dash": {
       tagline: "Všichni místní AI agenti pro kódování v jednom okně — Claude Code, Codex, Gemini a další: relace, tokeny, náklady a zátěž systému",
-      highlights: ["Živý stav, kontext a odhad nákladů s upozorněním na čekající vstup", "Využití podle dne, projektu, modelu a agenta a grafy CPU a paměti", "Podporuje 17 agentů včetně Claude Code, Codex, Gemini a Qwen"],
+      highlights: ["Živý stav, kontext a odhad nákladů s upozorněním na čekající vstup", "Využití podle dne, projektu, modelu a agenta — filtr jedním kliknutím, vlastní ceny, export do CSV", "Podporuje 17 agentů včetně Claude Code, Codex, Gemini a Qwen"],
     },
     "pane-sticker": {
       tagline: "Překryv, který popíše každý panel Windows Terminal jeho skutečným pracovním adresářem",

@@ -26,7 +26,7 @@
     "pushedAt": "2026-10-12T02:19:32Z",
     "defaultBranch": "master",
     "latestRelease": null,
-    "syncedAt": "2026-12-15T01:52:17.069Z"
+    "syncedAt": "2026-12-18T04:09:49.310Z"
   },
   "mintsoft-opensource/btop-gui": {
     "url": "https://github.com/mintsoft-opensource/btop-gui",
@@ -50,7 +50,7 @@
       "url": "https://github.com/mintsoft-opensource/btop-gui/releases/tag/v0.0.1",
       "publishedAt": "2026-11-14T10:02:49Z"
     },
-    "syncedAt": "2026-12-15T01:52:17.722Z"
+    "syncedAt": "2026-12-18T04:09:49.988Z"
   },
   "mintsoft-opensource/pm2-gui": {
     "url": "https://github.com/mintsoft-opensource/pm2-gui",
@@ -74,7 +74,7 @@
       "url": "https://github.com/mintsoft-opensource/pm2-gui/releases/tag/v0.0.1",
       "publishedAt": "2026-11-15T04:58:27Z"
     },
-    "syncedAt": "2026-12-15T01:52:18.523Z"
+    "syncedAt": "2026-12-18T04:09:50.626Z"
   },
   "mintsoft-opensource/agent-dash": {
     "url": "https://github.com/mintsoft-opensource/agent-dash",
@@ -85,20 +85,20 @@
     "license": "Apache-2.0",
     "language": "Rust",
     "languages": {
-      "Rust": 778686,
-      "TypeScript": 429872,
+      "Rust": 799433,
+      "TypeScript": 444061,
       "CSS": 11079,
       "JavaScript": 2072
     },
     "topics": [],
-    "pushedAt": "2026-12-15T01:39:35Z",
+    "pushedAt": "2026-12-18T03:58:37Z",
     "defaultBranch": "main",
     "latestRelease": {
-      "tag": "v0.2.0",
-      "url": "https://github.com/mintsoft-opensource/agent-dash/releases/tag/v0.2.0",
-      "publishedAt": "2026-12-15T01:50:48Z"
+      "tag": "v0.3.0",
+      "url": "https://github.com/mintsoft-opensource/agent-dash/releases/tag/v0.3.0",
+      "publishedAt": "2026-12-18T04:09:21Z"
     },
-    "syncedAt": "2026-12-15T01:52:19.160Z"
+    "syncedAt": "2026-12-18T04:09:51.191Z"
   },
   "mintsoft-opensource/pane-sticker": {
     "url": "https://github.com/mintsoft-opensource/pane-sticker",
@@ -127,6 +127,6 @@
       "url": "https://github.com/mintsoft-opensource/pane-sticker/releases/tag/v1.0.15",
       "publishedAt": "2026-11-19T13:57:07Z"
     },
-    "syncedAt": "2026-12-15T01:52:19.773Z"
+    "syncedAt": "2026-12-18T04:09:51.808Z"
   }
 }

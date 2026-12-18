@@ -59,7 +59,7 @@ export default {
     },
     "agent-dash": {
       tagline: "Claude Code・Codex・Gemini などローカル AI コーディングエージェントをひとつの画面で — セッション・トークン・コスト・システム負荷",
-      highlights: ["実行中セッションの状態・コンテキスト・推定コストと入力待ち通知", "日・プロジェクト・モデル・エージェント別の使用量と CPU・メモリグラフ", "Claude Code・Codex・Gemini・Qwen など 17 種のエージェントに対応"],
+      highlights: ["実行中セッションの状態・コンテキスト・推定コストと入力待ち通知", "日・プロジェクト・モデル・エージェント別の使用量 — クリックで絞り込み、単価を編集、CSV 出力", "Claude Code・Codex・Gemini・Qwen など 17 種のエージェントに対応"],
     },
     "pane-sticker": {
       tagline: "Windows Terminal のすべてのペインに、実際の作業ディレクトリを表示するオーバーレイ",

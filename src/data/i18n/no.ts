@@ -59,7 +59,7 @@ export default {
     },
     "agent-dash": {
       tagline: "Alle lokale AI-kodeagenter i ett vindu — Claude Code, Codex, Gemini og flere: økter, tokens, kostnad og systembelastning",
-      highlights: ["Status, kontekst og anslått kostnad i sanntid, med varsel når input ventes", "Bruk per dag, prosjekt, modell og agent, pluss CPU- og minnegrafer", "Støtter 17 agenter, blant annet Claude Code, Codex, Gemini og Qwen"],
+      highlights: ["Status, kontekst og anslått kostnad i sanntid, med varsel når input ventes", "Bruk per dag, prosjekt, modell og agent – filtrer med ett klikk, egne priser, eksport til CSV", "Støtter 17 agenter, blant annet Claude Code, Codex, Gemini og Qwen"],
     },
     "pane-sticker": {
       tagline: "Et overlegg som merker hvert Windows Terminal-panel med dets faktiske arbeidsmappe",
