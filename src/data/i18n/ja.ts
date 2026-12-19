@@ -71,7 +71,7 @@ export default {
     },
     "multi-chat": {
       tagline: "一度の質問に複数の AI コーディング CLI が並んで答えるデスクトップアプリ — Claude Code・Codex・Gemini CLI・Qwen Code など16種",
-      highlights: ["選んだエージェントに一度に質問し、回答を並べて比較、エージェントごとに続けて質問", "プロジェクトごとに複数の会話を保存 — 応答中でも別の会話やプロジェクトへ移動", "読み取り専用・編集許可・全自動承認の権限、API キーは OS の資格情報ストアに — 韓国語 UI · macOS · Windows · Linux"],
+      highlights: ["選んだエージェントに一度に質問して比較 — 差分表示・ベストアンサー・回答の統合", "プロジェクトごとに複数の会話を保存、全文検索と Markdown 書き出し — 応答中でも移動可能", "3 段階の権限、API キーは OS の資格情報ストアに、自動更新 — 韓国語・英語 UI · macOS · Windows · Linux"],
     },
   },
 } satisfies Dict;

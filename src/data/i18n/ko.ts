@@ -71,7 +71,7 @@ export default {
     },
     "multi-chat": {
       tagline: "한 번 물으면 여러 AI 코딩 CLI 가 나란히 답하는 데스크톱 앱 — Claude Code·Codex·Gemini CLI·Qwen Code 등 16종",
-      highlights: ["고른 에이전트에 한 번에 질문하고 칸마다 나란히 비교, 칸별로 이어서 묻기", "프로젝트마다 여러 대화 저장 — 응답 중에도 다른 대화·프로젝트로 이동", "읽기 전용·편집 허용·전체 승인 권한, API 키는 OS 자격 증명 저장소에 — macOS · Windows · Linux"],
+      highlights: ["고른 에이전트에 한 번에 질문하고 나란히 비교 — 차이 보기·좋은 답 표시·합쳐 정리하기", "프로젝트마다 여러 대화 저장·전체 검색·마크다운 내보내기 — 응답 중에도 다른 대화로 이동", "권한 3단계, API 키는 OS 자격 증명 저장소에, 자동 업데이트 — 한국어·영어 · macOS · Windows · Linux"],
     },
   },
 } satisfies Dict;

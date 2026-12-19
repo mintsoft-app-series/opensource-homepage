@@ -71,7 +71,7 @@ export default {
     },
     "multi-chat": {
       tagline: "Fråga en gång så svarar flera AI-kod-CLI:er sida vid sida — Claude Code, Codex, Gemini CLI, Qwen Code och 12 till",
-      highlights: ["Skicka en fråga till valda agenter, jämför svaren sida vid sida och följ upp med var och en", "Flera sparade chattar per projekt — byt chatt eller projekt medan svaren fortfarande strömmar in", "Skrivskyddat, redigering eller full automatisk godkänning; API-nycklar i systemets nyckelring — koreanskt gränssnitt · macOS · Windows · Linux"],
+      highlights: ["Fråga valda agenter på en gång och jämför — visa skillnader, markera bästa svaret, slå ihop svaren", "Flera sparade chattar per projekt med fulltextsökning och Markdown-export — byt även medan svaren strömmar in", "Tre behörighetsnivåer, API-nycklar i systemets nyckelring, automatiska uppdateringar — koreanskt och engelskt gränssnitt · macOS · Windows · Linux"],
     },
   },
 } satisfies Dict;

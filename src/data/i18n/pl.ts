@@ -71,7 +71,7 @@ export default {
     },
     "multi-chat": {
       tagline: "Zapytaj raz, a kilka CLI do programowania z AI odpowie obok siebie — Claude Code, Codex, Gemini CLI, Qwen Code i 12 innych",
-      highlights: ["Wyślij jedno pytanie do wybranych agentów, porównaj odpowiedzi obok siebie i dopytuj każdego osobno", "Wiele zapisanych rozmów w projekcie — zmieniaj rozmowę lub projekt, gdy odpowiedzi wciąż napływają", "Tylko odczyt, edycja lub pełna automatyczna zgoda; klucze API w systemowym magazynie poświadczeń — interfejs po koreańsku · macOS · Windows · Linux"],
+      highlights: ["Zapytaj wybranych agentów naraz i porównaj — pokaż różnice, oznacz najlepszą odpowiedź, scal odpowiedzi", "Wiele zapisanych rozmów w projekcie z wyszukiwaniem pełnotekstowym i eksportem do Markdown — przełączaj, gdy odpowiedzi wciąż napływają", "Trzy poziomy uprawnień, klucze API w systemowym magazynie poświadczeń, automatyczne aktualizacje — interfejs po koreańsku i angielsku · macOS · Windows · Linux"],
     },
   },
 } satisfies Dict;

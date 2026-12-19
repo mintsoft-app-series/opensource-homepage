@@ -71,7 +71,7 @@ export default {
     },
     "multi-chat": {
       tagline: "Ask once and several AI coding CLIs answer side by side — Claude Code, Codex, Gemini CLI, Qwen Code and 12 more",
-      highlights: ["Send one question to the agents you pick, compare the answers side by side, follow up with each", "Several saved chats per project — switch chats or projects while answers are still streaming", "Read-only, edit or full-auto permissions; API keys in the OS credential store — Korean UI · macOS · Windows · Linux"],
+      highlights: ["Ask the agents you pick at once and compare — diff two answers, mark the best, merge them into one", "Many saved chats per project with full-text search and Markdown export — switch while answers stream", "Three permission levels, API keys in the OS credential store, auto-update — Korean & English UI · macOS · Windows · Linux"],
     },
   },
 } satisfies Dict;

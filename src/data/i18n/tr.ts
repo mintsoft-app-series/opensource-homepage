@@ -71,7 +71,7 @@ export default {
     },
     "multi-chat": {
       tagline: "Bir kez sorun, birden çok yapay zekâ kodlama CLI'ı yan yana yanıtlasın — Claude Code, Codex, Gemini CLI, Qwen Code ve 12 tane daha",
-      highlights: ["Seçtiğiniz ajanlara tek soru gönderin, yanıtları yan yana karşılaştırın, her biriyle ayrıca devam edin", "Proje başına birden çok kayıtlı sohbet — yanıtlar akarken bile sohbet veya proje değiştirin", "Salt okunur, düzenleme veya tam otomatik onay; API anahtarları sistemin kimlik bilgisi deposunda — Korece arayüz · macOS · Windows · Linux"],
+      highlights: ["Seçtiğiniz ajanlara aynı anda sorun ve karşılaştırın — farkları görün, en iyi yanıtı işaretleyin, yanıtları birleştirin", "Proje başına birden çok kayıtlı sohbet, tam metin arama ve Markdown dışa aktarma — yanıtlar akarken bile geçiş yapın", "Üç izin düzeyi, API anahtarları sistemin kimlik bilgisi deposunda, otomatik güncelleme — Korece ve İngilizce arayüz · macOS · Windows · Linux"],
     },
   },
 } satisfies Dict;

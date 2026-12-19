@@ -71,7 +71,7 @@ export default {
     },
     "multi-chat": {
       tagline: "Kysy kerran, ja useampi tekoälykoodauksen CLI vastaa rinnakkain — Claude Code, Codex, Gemini CLI, Qwen Code ja 12 muuta",
-      highlights: ["Lähetä yksi kysymys valituille agenteille, vertaa vastauksia rinnakkain ja jatka kunkin kanssa erikseen", "Useita tallennettuja keskusteluja projektia kohden — vaihda keskustelua tai projektia vastausten vielä tullessa", "Vain luku, muokkaus tai täysi hyväksyntä; API-avaimet järjestelmän tunnistetietovarastossa — koreankielinen käyttöliittymä · macOS · Windows · Linux"],
+      highlights: ["Kysy valituilta agenteilta kerralla ja vertaa — näytä erot, merkitse paras vastaus, yhdistä vastaukset", "Useita tallennettuja keskusteluja projektia kohden, kokotekstihaku ja Markdown-vienti — vaihda vastausten vielä tullessa", "Kolme käyttöoikeustasoa, API-avaimet järjestelmän tunnistetietovarastossa, automaattiset päivitykset — korean- ja englanninkielinen käyttöliittymä · macOS · Windows · Linux"],
     },
   },
 } satisfies Dict;
