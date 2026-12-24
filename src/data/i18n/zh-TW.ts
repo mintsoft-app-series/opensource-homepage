@@ -71,7 +71,7 @@ export default {
     },
     "multi-chat": {
       tagline: "問一次，多個 AI 程式設計 CLI 並排作答的桌面應用 — Claude Code、Codex、Gemini CLI、Qwen Code 等 16 種",
-      highlights: ["一次向選定的代理提問並比較 — 差異檢視、合併成一個答案、讓它們互相審查", "每個代理可在各自的工作資料夾(git worktree)中作業 — 檢視變更後再套用到原資料夾", "檔案與圖片附件、完成通知、對話搜尋與 Markdown 匯出、自動更新 — 韓文與英文介面 · macOS · Windows · Linux"],
+      highlights: ["一次向選定的代理提問並比較 — 差異檢視、合併成一個答案、讓它們互相審查", "每個代理可在各自的工作資料夾(git worktree)中作業 — 並排執行測試進行比較，只把選定的檔案套用到原資料夾", "登入與用量上限提示、常用提問、檔案與圖片附件、完成通知、對話搜尋與 Markdown 匯出、自動更新 — 韓文與英文介面 · macOS · Windows · Linux"],
     },
   },
 } satisfies Dict;

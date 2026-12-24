@@ -71,7 +71,7 @@ export default {
     },
     "multi-chat": {
       tagline: "Einmal fragen, mehrere KI-Coding-CLIs antworten nebeneinander — Claude Code, Codex, Gemini CLI, Qwen Code und 12 weitere",
-      highlights: ["Gewählte Agenten auf einmal fragen und vergleichen — Unterschiede anzeigen, Antworten zusammenführen, gegenseitig prüfen lassen", "Jeder Agent kann in einem eigenen Git-Worktree arbeiten — Änderungen prüfen und dann in den Originalordner übernehmen", "Datei- und Bildanhänge, Benachrichtigung, wenn Antworten fertig sind, Chatsuche und Markdown-Export, automatische Updates — Oberfläche auf Koreanisch und Englisch · macOS · Windows · Linux"],
+      highlights: ["Gewählte Agenten auf einmal fragen und vergleichen — Unterschiede anzeigen, Antworten zusammenführen, gegenseitig prüfen lassen", "Jeder Agent kann in einem eigenen Git-Worktree arbeiten — Tests nebeneinander ausführen und nur die gewählten Dateien in den Originalordner übernehmen", "Hinweise zu Anmeldung und Nutzungslimit, gespeicherte Fragen, Datei- und Bildanhänge, Benachrichtigung, wenn Antworten fertig sind, Chatsuche und Markdown-Export, automatische Updates — Oberfläche auf Koreanisch und Englisch · macOS · Windows · Linux"],
     },
   },
 } satisfies Dict;

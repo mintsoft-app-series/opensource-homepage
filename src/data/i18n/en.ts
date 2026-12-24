@@ -71,7 +71,7 @@ export default {
     },
     "multi-chat": {
       tagline: "Ask once and several AI coding CLIs answer side by side — Claude Code, Codex, Gemini CLI, Qwen Code and 12 more",
-      highlights: ["Ask the agents you pick at once and compare — diff two answers, merge them, or have them review each other", "Each agent can work in its own git worktree — check what changed, then apply it to your folder", "File and image attachments, done notifications, chat search and Markdown export, auto-update — Korean & English UI · macOS · Windows · Linux"],
+      highlights: ["Ask the agents you pick at once and compare — diff two answers, merge them, or have them review each other", "Each agent can work in its own git worktree — run your tests side by side, then apply just the files you pick to your folder", "Login and usage-limit badges, saved prompts, file and image attachments, done notifications, chat search and Markdown export, auto-update — Korean & English UI · macOS · Windows · Linux"],
     },
   },
 } satisfies Dict;

@@ -71,7 +71,7 @@ export default {
     },
     "multi-chat": {
       tagline: "一度の質問に複数の AI コーディング CLI が並んで答えるデスクトップアプリ — Claude Code・Codex・Gemini CLI・Qwen Code など16種",
-      highlights: ["選んだエージェントに一度に質問して比較 — 差分表示・回答の統合・相互レビュー", "エージェントごとに専用の作業フォルダ(git worktree)で作業し、変更を確認してから元のフォルダに適用", "ファイル・画像の添付、完了通知、会話検索と Markdown 書き出し、自動更新 — 韓国語・英語 UI · macOS · Windows · Linux"],
+      highlights: ["選んだエージェントに一度に質問して比較 — 差分表示・回答の統合・相互レビュー", "エージェントごとに専用の作業フォルダ(git worktree)で作業 — テストを並べて比較し、選んだファイルだけを元のフォルダに適用", "ログイン・利用上限バッジ、よく使う質問、ファイル・画像の添付、完了通知、会話検索と Markdown 書き出し、自動更新 — 韓国語・英語 UI · macOS · Windows · Linux"],
     },
   },
 } satisfies Dict;

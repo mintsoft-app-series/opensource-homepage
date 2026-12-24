@@ -71,7 +71,7 @@ export default {
     },
     "multi-chat": {
       tagline: "Chiedi una volta e più CLI di programmazione IA rispondono fianco a fianco — Claude Code, Codex, Gemini CLI, Qwen Code e altri 12",
-      highlights: ["Chiedi agli agenti scelti tutti insieme e confronta — vedi le differenze, unisci le risposte, revisione incrociata tra agenti", "Ogni agente può lavorare nel proprio worktree Git — controlla le modifiche, poi applicale alla cartella originale", "Allegati di file e immagini, notifica quando le risposte sono pronte, ricerca ed esportazione Markdown, aggiornamenti automatici — interfaccia in coreano e inglese · macOS · Windows · Linux"],
+      highlights: ["Chiedi agli agenti scelti tutti insieme e confronta — vedi le differenze, unisci le risposte, revisione incrociata tra agenti", "Ogni agente può lavorare nel proprio worktree Git — esegui i test fianco a fianco, poi applica alla cartella originale solo i file scelti", "Avvisi di accesso e limiti d'uso, domande salvate, allegati di file e immagini, notifica quando le risposte sono pronte, ricerca ed esportazione Markdown, aggiornamenti automatici — interfaccia in coreano e inglese · macOS · Windows · Linux"],
     },
   },
 } satisfies Dict;
