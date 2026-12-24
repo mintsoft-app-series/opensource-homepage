@@ -67,7 +67,7 @@ export default {
     },
     "grid-dashboard": {
       tagline: "Beliebige Webseiten in einem freien Raster anordnen und jede einzeln automatisch aktualisieren — ein Dashboard für den Monitor, der immer läuft",
-      highlights: ["Zeilen und Spalten frei wählen, Zellen verbinden, Trennlinien ziehen", "Eigenes Aktualisierungsintervall pro Panel mit Countdown-Ring und automatischem Neuversuch bei Fehlern", "HTTP-Authentifizierung, selbstsignierte Zertifikate und dauerhafte Anmeldungen — macOS · Windows · Linux"],
+      highlights: ["Zeilen und Spalten frei wählen, Zellen verbinden, Trennlinien ziehen — mit eigenem Aktualisierungsintervall und Countdown-Ring pro Panel", "Systemstatus-Panel — CPU, Arbeitsspeicher, Netzwerk, Laufwerke, aktivste Prozesse, GPU und Temperatur dieses Computers als Live-Graphen wie in btop", "HTTP-Authentifizierung, selbstsignierte Zertifikate und dauerhafte Anmeldungen — macOS · Windows · Linux"],
     },
     "multi-chat": {
       tagline: "Einmal fragen, mehrere KI-Coding-CLIs antworten nebeneinander — Claude Code, Codex, Gemini CLI, Qwen Code und 12 weitere",

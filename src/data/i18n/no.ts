@@ -67,7 +67,7 @@ export default {
     },
     "grid-dashboard": {
       tagline: "Plasser nettsider i et fritt rutenett og oppdater hvert panel automatisk — et dashbord for skjermen som alltid står på",
-      highlights: ["Fritt antall rader og kolonner, slå sammen celler, dra i skillelinjene", "Eget oppdateringsintervall per panel med nedtellingsring og automatisk nytt forsøk ved feil", "HTTP-autentisering, selvsignerte sertifikater og vedvarende pålogginger — macOS · Windows · Linux"],
+      highlights: ["Fritt antall rader og kolonner, slå sammen celler, dra i skillelinjene og eget oppdateringsintervall med nedtellingsring per panel", "Systemstatuspanel — denne datamaskinens CPU, minne, nettverk, disker, mest aktive prosesser, GPU og temperatur som livegrafer i btop-stil", "HTTP-autentisering, selvsignerte sertifikater og vedvarende pålogginger — macOS · Windows · Linux"],
     },
     "multi-chat": {
       tagline: "Spør én gang, og flere AI-kode-CLI-er svarer side om side — Claude Code, Codex, Gemini CLI, Qwen Code og 12 til",

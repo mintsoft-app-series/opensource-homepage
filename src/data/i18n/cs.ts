@@ -67,7 +67,7 @@ export default {
     },
     "grid-dashboard": {
       tagline: "Rozmístěte webové stránky do volné mřížky a každou automaticky obnovujte — přehledový panel pro monitor, který stále běží",
-      highlights: ["Libovolný počet řádků a sloupců, slučování buněk, přetahování oddělovačů", "Vlastní interval obnovení pro každý panel s odpočítávacím kroužkem a automatickým opakováním při chybě", "HTTP ověřování, certifikáty s vlastním podpisem a trvalé přihlášení — macOS · Windows · Linux"],
+      highlights: ["Libovolný počet řádků a sloupců, slučování buněk, přetahování oddělovačů a vlastní interval obnovení s odpočítávacím kroužkem pro každý panel", "Panel stavu systému — procesor, paměť, síť, disky, nejaktivnější procesy, GPU a teplota tohoto počítače v živých grafech jako v btop", "HTTP ověřování, certifikáty s vlastním podpisem a trvalé přihlášení — macOS · Windows · Linux"],
     },
     "multi-chat": {
       tagline: "Zeptejte se jednou a několik AI CLI pro programování odpoví vedle sebe — Claude Code, Codex, Gemini CLI, Qwen Code a dalších 12",

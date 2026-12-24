@@ -67,7 +67,7 @@ export default {
     },
     "grid-dashboard": {
       tagline: "Rozmieść strony WWW na swobodnej siatce i odświeżaj każdą automatycznie — pulpit dla monitora, który zawsze jest włączony",
-      highlights: ["Dowolna liczba wierszy i kolumn, scalanie komórek, przeciąganie separatorów", "Osobny interwał odświeżania dla każdego panelu z pierścieniem odliczania i automatycznym ponowieniem po błędzie", "Uwierzytelnianie HTTP, certyfikaty z podpisem własnym i trwałe logowanie — macOS · Windows · Linux"],
+      highlights: ["Dowolna liczba wierszy i kolumn, scalanie komórek, przeciąganie separatorów i osobny interwał odświeżania z pierścieniem odliczania dla każdego panelu", "Panel stanu systemu — procesor, pamięć, sieć, dyski, najbardziej aktywne procesy, GPU i temperatura tego komputera na wykresach na żywo w stylu btop", "Uwierzytelnianie HTTP, certyfikaty z podpisem własnym i trwałe logowanie — macOS · Windows · Linux"],
     },
     "multi-chat": {
       tagline: "Zapytaj raz, a kilka CLI do programowania z AI odpowie obok siebie — Claude Code, Codex, Gemini CLI, Qwen Code i 12 innych",

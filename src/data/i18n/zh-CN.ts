@@ -67,7 +67,7 @@ export default {
     },
     "grid-dashboard": {
       tagline: "将多个网页自由排布在网格中，每个面板独立自动刷新 — 适合常驻显示器的监控看板",
-      highlights: ["自由设置行列、合并单元格、拖动分隔线调整比例", "每个面板单独的刷新间隔与倒计时环，出错自动重试", "支持 HTTP 认证、自签名证书与登录状态保持 — macOS · Windows · Linux"],
+      highlights: ["自由设置行列、合并单元格、拖动分隔线，每个面板单独的刷新间隔与倒计时环", "系统状态面板 — 像 btop 一样以实时图表显示本机的 CPU、内存、网络、磁盘、进程、GPU 和温度", "支持 HTTP 认证、自签名证书与登录状态保持 — macOS · Windows · Linux"],
     },
     "multi-chat": {
       tagline: "问一次，多个 AI 编程 CLI 并排作答的桌面应用 — Claude Code、Codex、Gemini CLI、Qwen Code 等 16 种",

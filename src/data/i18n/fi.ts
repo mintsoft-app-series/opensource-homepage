@@ -67,7 +67,7 @@ export default {
     },
     "grid-dashboard": {
       tagline: "Aseta verkkosivut vapaaseen ruudukkoon ja päivitä jokainen paneeli automaattisesti — kojelauta aina päällä olevalle näytölle",
-      highlights: ["Vapaa rivi- ja sarakemäärä, solujen yhdistäminen, jakajien vetäminen", "Paneelikohtainen päivitysväli, lähtölaskentarengas ja automaattinen uusintayritys virheissä", "HTTP-todennus, itse allekirjoitetut varmenteet ja pysyvät kirjautumiset — macOS · Windows · Linux"],
+      highlights: ["Vapaa rivi- ja sarakemäärä, solujen yhdistäminen, jakajien vetäminen ja paneelikohtainen päivitysväli lähtölaskentarenkaalla", "Järjestelmän tila -paneeli — tämän tietokoneen suoritin, muisti, verkko, levyt, aktiivisimmat prosessit, GPU ja lämpötila reaaliaikaisina kaavioina btopin tapaan", "HTTP-todennus, itse allekirjoitetut varmenteet ja pysyvät kirjautumiset — macOS · Windows · Linux"],
     },
     "multi-chat": {
       tagline: "Kysy kerran, ja useampi tekoälykoodauksen CLI vastaa rinnakkain — Claude Code, Codex, Gemini CLI, Qwen Code ja 12 muuta",

@@ -67,7 +67,7 @@ export default {
     },
     "grid-dashboard": {
       tagline: "Zet webpagina's in een vrij raster en ververs elk paneel automatisch — een dashboard voor de monitor die altijd aan staat",
-      highlights: ["Vrij aantal rijen en kolommen, cellen samenvoegen, scheidingslijnen verslepen", "Eigen verversingsinterval per paneel met aftelring en automatisch opnieuw proberen bij fouten", "HTTP-authenticatie, zelfondertekende certificaten en blijvende aanmeldingen — macOS · Windows · Linux"],
+      highlights: ["Vrij aantal rijen en kolommen, cellen samenvoegen, scheidingslijnen verslepen en een eigen verversingsinterval met aftelring per paneel", "Systeemstatuspaneel — cpu, geheugen, netwerk, schijven, actiefste processen, gpu en temperatuur van deze computer als live grafieken zoals in btop", "HTTP-authenticatie, zelfondertekende certificaten en blijvende aanmeldingen — macOS · Windows · Linux"],
     },
     "multi-chat": {
       tagline: "Eén keer vragen, meerdere AI-codeer-CLI's antwoorden naast elkaar — Claude Code, Codex, Gemini CLI, Qwen Code en 12 meer",

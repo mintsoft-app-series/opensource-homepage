@@ -67,7 +67,7 @@ export default {
     },
     "grid-dashboard": {
       tagline: "將多個網頁自由排列在網格中，每個面板獨立自動重新整理 — 適合常駐螢幕的監控儀表板",
-      highlights: ["自由設定列與欄、合併儲存格、拖曳分隔線調整比例", "每個面板獨立的重新整理間隔與倒數環，出錯時自動重試", "支援 HTTP 驗證、自簽憑證與登入狀態保持 — macOS · Windows · Linux"],
+      highlights: ["自由設定列與欄、合併儲存格、拖曳分隔線，每個面板獨立的重新整理間隔與倒數環", "系統狀態面板 — 像 btop 一樣以即時圖表顯示本機的 CPU、記憶體、網路、磁碟、處理程序、GPU 與溫度", "支援 HTTP 驗證、自簽憑證與登入狀態保持 — macOS · Windows · Linux"],
     },
     "multi-chat": {
       tagline: "問一次，多個 AI 程式設計 CLI 並排作答的桌面應用 — Claude Code、Codex、Gemini CLI、Qwen Code 等 16 種",

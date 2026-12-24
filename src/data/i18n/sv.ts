@@ -67,7 +67,7 @@ export default {
     },
     "grid-dashboard": {
       tagline: "Placera webbsidor i ett fritt rutnät och uppdatera varje panel automatiskt — en instrumentpanel för skärmen som alltid är på",
-      highlights: ["Valfritt antal rader och kolumner, sammanfoga celler, dra i avdelarna", "Eget uppdateringsintervall per panel med nedräkningsring och automatiskt nytt försök vid fel", "HTTP-autentisering, självsignerade certifikat och bestående inloggningar — macOS · Windows · Linux"],
+      highlights: ["Valfritt antal rader och kolumner, sammanfoga celler, dra i avdelarna och eget uppdateringsintervall med nedräkningsring per panel", "Systemstatuspanel — den här datorns CPU, minne, nätverk, diskar, mest aktiva processer, GPU och temperatur som livegrafer i btop-stil", "HTTP-autentisering, självsignerade certifikat och bestående inloggningar — macOS · Windows · Linux"],
     },
     "multi-chat": {
       tagline: "Fråga en gång så svarar flera AI-kod-CLI:er sida vid sida — Claude Code, Codex, Gemini CLI, Qwen Code och 12 till",

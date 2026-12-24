@@ -67,7 +67,7 @@ export default {
     },
     "grid-dashboard": {
       tagline: "Sắp xếp nhiều trang web trên lưới tự do và tự động làm mới từng ô — bảng điều khiển cho màn hình luôn bật",
-      highlights: ["Tùy ý số hàng và cột, gộp ô, kéo đường chia để đổi tỉ lệ", "Chu kỳ làm mới riêng cho từng ô với vòng đếm ngược và tự thử lại khi lỗi", "Xác thực HTTP, chứng chỉ tự ký và giữ trạng thái đăng nhập — macOS · Windows · Linux"],
+      highlights: ["Tùy ý số hàng và cột, gộp ô, kéo đường chia, chu kỳ làm mới riêng cho từng ô với vòng đếm ngược", "Ô trạng thái hệ thống — CPU, bộ nhớ, mạng, ổ đĩa, tiến trình bận nhất, GPU và nhiệt độ của máy này dưới dạng biểu đồ trực tiếp kiểu btop", "Xác thực HTTP, chứng chỉ tự ký và giữ trạng thái đăng nhập — macOS · Windows · Linux"],
     },
     "multi-chat": {
       tagline: "Hỏi một lần, nhiều CLI lập trình AI trả lời song song — Claude Code, Codex, Gemini CLI, Qwen Code và 12 công cụ khác",

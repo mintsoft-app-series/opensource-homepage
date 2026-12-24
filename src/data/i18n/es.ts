@@ -67,7 +67,7 @@ export default {
     },
     "grid-dashboard": {
       tagline: "Coloca páginas web en una cuadrícula libre y actualiza cada una automáticamente — un panel para el monitor que siempre tienes encendido",
-      highlights: ["Filas y columnas libres, combinar celdas y arrastrar divisores", "Intervalo de actualización por panel con anillo de cuenta atrás y reintento automático ante errores", "Autenticación HTTP, certificados autofirmados y sesiones persistentes — macOS · Windows · Linux"],
+      highlights: ["Filas y columnas libres, combinar celdas, arrastrar divisores e intervalo de actualización por panel con anillo de cuenta atrás", "Panel de estado del sistema: CPU, memoria, red, discos, procesos más activos, GPU y temperatura de este equipo en gráficos en vivo al estilo btop", "Autenticación HTTP, certificados autofirmados y sesiones persistentes — macOS · Windows · Linux"],
     },
     "multi-chat": {
       tagline: "Pregunta una vez y varias CLI de programación con IA responden lado a lado — Claude Code, Codex, Gemini CLI, Qwen Code y 12 más",

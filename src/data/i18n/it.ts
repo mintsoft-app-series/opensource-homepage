@@ -67,7 +67,7 @@ export default {
     },
     "grid-dashboard": {
       tagline: "Disponi pagine web in una griglia libera e aggiorna ciascuna automaticamente — una dashboard per il monitor sempre acceso",
-      highlights: ["Righe e colonne libere, unione di celle, divisori trascinabili", "Intervallo di aggiornamento per pannello con anello del conto alla rovescia e nuovo tentativo automatico in caso di errore", "Autenticazione HTTP, certificati autofirmati e accessi persistenti — macOS · Windows · Linux"],
+      highlights: ["Righe e colonne libere, unione di celle, divisori trascinabili e intervallo di aggiornamento per pannello con anello del conto alla rovescia", "Pannello stato del sistema — CPU, memoria, rete, dischi, processi più attivi, GPU e temperatura di questo computer in grafici in tempo reale stile btop", "Autenticazione HTTP, certificati autofirmati e accessi persistenti — macOS · Windows · Linux"],
     },
     "multi-chat": {
       tagline: "Chiedi una volta e più CLI di programmazione IA rispondono fianco a fianco — Claude Code, Codex, Gemini CLI, Qwen Code e altri 12",

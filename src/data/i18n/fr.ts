@@ -67,7 +67,7 @@ export default {
     },
     "grid-dashboard": {
       tagline: "Disposez des pages web sur une grille libre et actualisez chacune automatiquement — un tableau de bord pour l'écran toujours allumé",
-      highlights: ["Lignes et colonnes libres, fusion de cellules, séparateurs à faire glisser", "Intervalle d'actualisation par panneau avec anneau de compte à rebours et nouvelle tentative automatique en cas d'erreur", "Authentification HTTP, certificats auto-signés et sessions conservées — macOS · Windows · Linux"],
+      highlights: ["Lignes et colonnes libres, fusion de cellules, séparateurs à faire glisser et intervalle d'actualisation par panneau avec anneau de compte à rebours", "Panneau d'état du système — processeur, mémoire, réseau, disques, processus les plus actifs, GPU et température de cet ordinateur en graphiques temps réel façon btop", "Authentification HTTP, certificats auto-signés et sessions conservées — macOS · Windows · Linux"],
     },
     "multi-chat": {
       tagline: "Une seule question, plusieurs CLI de code IA répondent côte à côte — Claude Code, Codex, Gemini CLI, Qwen Code et 12 autres",

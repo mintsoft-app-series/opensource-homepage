@@ -67,7 +67,7 @@ export default {
     },
     "grid-dashboard": {
       tagline: "Pin any web pages to a free-form grid and auto-refresh each one — a wall dashboard for the monitor you keep open",
-      highlights: ["Any rows and columns, merged cells, drag dividers to resize", "Per-panel refresh interval with a countdown ring and automatic retry on errors", "HTTP auth, self-signed certificates and persistent logins — macOS · Windows · Linux"],
+      highlights: ["Any rows and columns, merged cells and draggable dividers, with a per-panel refresh interval and countdown ring", "System status panel — this computer's CPU, memory, network, disks, top processes, GPU and temperature as btop-style live graphs", "HTTP auth, self-signed certificates and persistent logins — macOS · Windows · Linux"],
     },
     "multi-chat": {
       tagline: "Ask once and several AI coding CLIs answer side by side — Claude Code, Codex, Gemini CLI, Qwen Code and 12 more",

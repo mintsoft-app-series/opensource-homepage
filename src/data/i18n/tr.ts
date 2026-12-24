@@ -67,7 +67,7 @@ export default {
     },
     "grid-dashboard": {
       tagline: "Web sayfalarını serbest bir ızgaraya yerleştirin ve her birini otomatik yenileyin — sürekli açık duran monitör için bir pano",
-      highlights: ["Serbest satır ve sütun sayısı, hücre birleştirme, ayırıcıları sürükleme", "Panel başına yenileme aralığı, geri sayım halkası ve hatada otomatik yeniden deneme", "HTTP kimlik doğrulama, kendinden imzalı sertifikalar ve kalıcı oturumlar — macOS · Windows · Linux"],
+      highlights: ["Serbest satır ve sütun sayısı, hücre birleştirme, ayırıcıları sürükleme ve geri sayım halkalı panel başına yenileme aralığı", "Sistem durumu paneli — bu bilgisayarın CPU, bellek, ağ, disk, en etkin işlem, GPU ve sıcaklık bilgileri btop tarzı canlı grafiklerle", "HTTP kimlik doğrulama, kendinden imzalı sertifikalar ve kalıcı oturumlar — macOS · Windows · Linux"],
     },
     "multi-chat": {
       tagline: "Bir kez sorun, birden çok yapay zekâ kodlama CLI'ı yan yana yanıtlasın — Claude Code, Codex, Gemini CLI, Qwen Code ve 12 tane daha",

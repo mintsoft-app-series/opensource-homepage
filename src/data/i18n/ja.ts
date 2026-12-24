@@ -67,7 +67,7 @@ export default {
     },
     "grid-dashboard": {
       tagline: "複数のウェブページを自由なグリッドに並べ、パネルごとに自動更新 — モニターに常時表示するダッシュボード",
-      highlights: ["行・列を自由に変更、セル結合、境界線ドラッグで比率調整", "パネルごとの更新間隔とカウントダウンリング、エラー時の自動再試行", "HTTP 認証・自己署名証明書・ログイン状態の保持 — macOS · Windows · Linux"],
+      highlights: ["行・列を自由に変更、セル結合・境界線ドラッグ、パネルごとの更新間隔とカウントダウンリング", "システム状態パネル — このコンピューターの CPU・メモリ・ネットワーク・ディスク・プロセス・GPU・温度を btop のようにリアルタイムグラフで", "HTTP 認証・自己署名証明書・ログイン状態の保持 — macOS · Windows · Linux"],
     },
     "multi-chat": {
       tagline: "一度の質問に複数の AI コーディング CLI が並んで答えるデスクトップアプリ — Claude Code・Codex・Gemini CLI・Qwen Code など16種",
