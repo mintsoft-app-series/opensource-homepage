@@ -71,7 +71,7 @@ export default {
     },
     "multi-chat": {
       tagline: "Bertanya sekali, beberapa CLI coding AI menjawab berdampingan — Claude Code, Codex, Gemini CLI, Qwen Code, dan 12 lainnya",
-      highlights: ["Tanyakan ke agen pilihan sekaligus dan bandingkan — lihat perbedaan, tandai jawaban terbaik, gabungkan jawaban", "Banyak percakapan tersimpan per proyek dengan pencarian teks lengkap dan ekspor Markdown — pindah saat jawaban masih mengalir", "Tiga tingkat izin, kunci API di penyimpanan kredensial sistem, pembaruan otomatis — antarmuka bahasa Korea dan Inggris · macOS · Windows · Linux"],
+      highlights: ["Tanyakan ke agen pilihan sekaligus dan bandingkan — lihat perbedaan, gabungkan jawaban, minta mereka saling meninjau", "Setiap agen bisa bekerja di git worktree sendiri — periksa perubahannya, lalu terapkan ke folder asli", "Lampiran file dan gambar, notifikasi saat jawaban selesai, pencarian dan ekspor Markdown, pembaruan otomatis — antarmuka bahasa Korea dan Inggris · macOS · Windows · Linux"],
     },
   },
 } satisfies Dict;

@@ -71,7 +71,7 @@ export default {
     },
     "multi-chat": {
       tagline: "问一次，多个 AI 编程 CLI 并排作答的桌面应用 — Claude Code、Codex、Gemini CLI、Qwen Code 等 16 种",
-      highlights: ["一次向所选智能体提问并对比 — 差异查看、标记最佳回答、合并为一个答案", "每个项目保存多个对话，支持全文搜索和 Markdown 导出 — 回答进行中也能切换", "三级权限，API 密钥存于系统凭据库，自动更新 — 韩语与英语界面 · macOS · Windows · Linux"],
+      highlights: ["一次向所选智能体提问并对比 — 差异查看、合并为一个答案、让它们互相审查", "每个智能体可在各自的工作文件夹(git worktree)中工作 — 查看改动后再应用到原文件夹", "文件和图片附件、完成通知、对话搜索与 Markdown 导出、自动更新 — 韩语与英语界面 · macOS · Windows · Linux"],
     },
   },
 } satisfies Dict;

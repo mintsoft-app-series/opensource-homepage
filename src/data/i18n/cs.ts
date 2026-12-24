@@ -71,7 +71,7 @@ export default {
     },
     "multi-chat": {
       tagline: "Zeptejte se jednou a několik AI CLI pro programování odpoví vedle sebe — Claude Code, Codex, Gemini CLI, Qwen Code a dalších 12",
-      highlights: ["Zeptejte se vybraných agentů najednou a porovnejte — zobrazit rozdíly, označit nejlepší odpověď, sloučit odpovědi", "Více uložených konverzací v projektu s fulltextovým vyhledáváním a exportem do Markdownu — přepínejte i během odpovědí", "Tři úrovně oprávnění, klíče API v systémovém úložišti přihlašovacích údajů, automatické aktualizace — korejské a anglické rozhraní · macOS · Windows · Linux"],
+      highlights: ["Zeptejte se vybraných agentů najednou a porovnejte — zobrazit rozdíly, sloučit odpovědi, vzájemná kontrola odpovědí", "Každý agent může pracovat ve vlastním Git worktree — zkontrolujte změny a pak je přeneste do původní složky", "Přílohy souborů a obrázků, oznámení o dokončených odpovědích, vyhledávání a export do Markdownu, automatické aktualizace — korejské a anglické rozhraní · macOS · Windows · Linux"],
     },
   },
 } satisfies Dict;
