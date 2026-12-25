@@ -26,7 +26,7 @@
     "pushedAt": "2026-10-12T02:19:32Z",
     "defaultBranch": "master",
     "latestRelease": null,
-    "syncedAt": "2026-12-24T13:37:25.329Z"
+    "syncedAt": "2026-12-25T04:59:21.624Z"
   },
   "mintsoft-opensource/btop-gui": {
     "url": "https://github.com/mintsoft-opensource/btop-gui",
@@ -50,7 +50,7 @@
       "url": "https://github.com/mintsoft-opensource/btop-gui/releases/tag/v0.0.1",
       "publishedAt": "2026-11-14T10:02:49Z"
     },
-    "syncedAt": "2026-12-24T13:37:26.190Z"
+    "syncedAt": "2026-12-25T04:59:22.312Z"
   },
   "mintsoft-opensource/pm2-gui": {
     "url": "https://github.com/mintsoft-opensource/pm2-gui",
@@ -74,7 +74,7 @@
       "url": "https://github.com/mintsoft-opensource/pm2-gui/releases/tag/v0.0.1",
       "publishedAt": "2026-11-15T04:58:27Z"
     },
-    "syncedAt": "2026-12-24T13:37:27.073Z"
+    "syncedAt": "2026-12-25T04:59:22.985Z"
   },
   "mintsoft-opensource/agent-dash": {
     "url": "https://github.com/mintsoft-opensource/agent-dash",
@@ -98,7 +98,7 @@
       "url": "https://github.com/mintsoft-opensource/agent-dash/releases/tag/v0.4.0",
       "publishedAt": "2026-12-24T08:05:45Z"
     },
-    "syncedAt": "2026-12-24T13:37:27.925Z"
+    "syncedAt": "2026-12-25T04:59:23.598Z"
   },
   "mintsoft-opensource/pane-sticker": {
     "url": "https://github.com/mintsoft-opensource/pane-sticker",
@@ -127,7 +127,7 @@
       "url": "https://github.com/mintsoft-opensource/pane-sticker/releases/tag/v1.0.15",
       "publishedAt": "2026-11-19T13:57:07Z"
     },
-    "syncedAt": "2026-12-24T13:37:28.776Z"
+    "syncedAt": "2026-12-25T04:59:24.252Z"
   },
   "mintsoft-opensource/grid-dashboard": {
     "url": "https://github.com/mintsoft-opensource/grid-dashboard",
@@ -151,7 +151,7 @@
       "url": "https://github.com/mintsoft-opensource/grid-dashboard/releases/tag/v0.0.5",
       "publishedAt": "2026-12-24T04:56:00Z"
     },
-    "syncedAt": "2026-12-24T13:37:29.652Z"
+    "syncedAt": "2026-12-25T04:59:24.855Z"
   },
   "mintsoft-opensource/multi-chat": {
     "url": "https://github.com/mintsoft-opensource/multi-chat",
@@ -176,6 +176,6 @@
       "url": "https://github.com/mintsoft-opensource/multi-chat/releases/tag/v0.0.4",
       "publishedAt": "2026-12-24T13:31:24Z"
     },
-    "syncedAt": "2026-12-24T13:37:30.633Z"
+    "syncedAt": "2026-12-25T04:59:25.483Z"
   }
 }

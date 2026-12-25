@@ -59,7 +59,7 @@ export default {
     },
     "agent-dash": {
       tagline: "Alle lokalen KI-Coding-Agents in einem Fenster — Claude Code, Codex, Gemini und mehr: Sitzungen, Tokens, Kosten und Systemlast",
-      highlights: ["Live-Status, Kontext und geschätzte Kosten, mit Hinweis bei wartender Eingabe", "Nutzung nach Tag, Projekt, Modell und Agent — per Klick filtern, eigene Preise festlegen, CSV-Export", "Unterstützt 17 Agents, darunter Claude Code, Codex, Gemini und Qwen"],
+      highlights: ["Live-Status, Kontext und geschätzte Kosten — Hinweise und Budgets pro Agent auch aus dem Tray", "Nutzung nach Tag, Projekt, Modell und Agent — per Klick filtern, eigene Preise festlegen, CSV-Export", "Unterstützt 17 Agents, darunter Claude Code, Codex, Gemini und Qwen"],
     },
     "pane-sticker": {
       tagline: "Ein Overlay, das jedes Windows-Terminal-Pane mit seinem echten Arbeitsverzeichnis beschriftet",

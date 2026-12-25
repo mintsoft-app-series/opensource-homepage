@@ -59,7 +59,7 @@ export default {
     },
     "agent-dash": {
       tagline: "Todos os agentes de programação com IA locais numa janela — Claude Code, Codex, Gemini e outros: sessões, tokens, custo e carga do sistema",
-      highlights: ["Estado, contexto e custo estimado ao vivo, com alertas de espera por resposta", "Uso por dia, projeto, modelo e agente: filtre com um clique, edite os preços e exporte em CSV", "Suporta 17 agentes, incluindo Claude Code, Codex, Gemini e Qwen"],
+      highlights: ["Status ao vivo, contexto e custo estimado: alertas e orçamentos por agente mesmo na bandeja", "Uso por dia, projeto, modelo e agente: filtre com um clique, edite os preços e exporte em CSV", "Suporta 17 agentes, incluindo Claude Code, Codex, Gemini e Qwen"],
     },
     "pane-sticker": {
       tagline: "Uma sobreposição que etiqueta cada painel do Windows Terminal com o seu verdadeiro diretório de trabalho",

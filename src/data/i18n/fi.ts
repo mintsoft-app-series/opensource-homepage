@@ -59,7 +59,7 @@ export default {
     },
     "agent-dash": {
       tagline: "Kaikki paikalliset tekoälykoodausagentit yhdessä ikkunassa — Claude Code, Codex, Gemini ja muut: istunnot, tokenit, kustannukset ja järjestelmäkuorma",
-      highlights: ["Tila, konteksti ja arvioitu hinta reaaliajassa sekä ilmoitus syötteen odotuksesta", "Käyttö päivän, projektin, mallin ja agentin mukaan – suodatus yhdellä napsautuksella, omat hinnat, CSV-vienti", "Tukee 17 agenttia, mm. Claude Code, Codex, Gemini ja Qwen"],
+      highlights: ["Tila, konteksti ja arvioitu hinta reaaliajassa – ilmoitukset ja agenttikohtaiset budjetit myös ilmaisinalueelta", "Käyttö päivän, projektin, mallin ja agentin mukaan – suodatus yhdellä napsautuksella, omat hinnat, CSV-vienti", "Tukee 17 agenttia, mm. Claude Code, Codex, Gemini ja Qwen"],
     },
     "pane-sticker": {
       tagline: "Peittokuva, joka merkitsee jokaisen Windows Terminal -ruudun sen todellisella työhakemistolla",

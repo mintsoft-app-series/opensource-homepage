@@ -59,7 +59,7 @@ export default {
     },
     "agent-dash": {
       tagline: "在一个窗口查看 Claude Code、Codex、Gemini 等本地 AI 编程代理 — 会话、Token、成本与系统负载",
-      highlights: ["运行中会话的状态、上下文、估算成本及等待输入提醒", "按日、项目、模型、代理统计用量 — 点击筛选、自定义单价、导出 CSV", "支持 Claude Code、Codex、Gemini、Qwen 等 17 种代理"],
+      highlights: ["运行中会话的状态、上下文与估算成本 — 最小化到托盘也会提醒，并支持按代理设预算", "按日、项目、模型、代理统计用量 — 点击筛选、自定义单价、导出 CSV", "支持 Claude Code、Codex、Gemini、Qwen 等 17 种代理"],
     },
     "pane-sticker": {
       tagline: "在 Windows Terminal 的每个窗格上标注其真实工作目录的悬浮层",

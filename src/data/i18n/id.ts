@@ -59,7 +59,7 @@ export default {
     },
     "agent-dash": {
       tagline: "Semua agen coding AI lokal dalam satu jendela — Claude Code, Codex, Gemini, dan lainnya: sesi, token, biaya, dan beban sistem",
-      highlights: ["Status, konteks, dan perkiraan biaya langsung, dengan peringatan saat menunggu input", "Pemakaian per hari, proyek, model, dan agen — filter sekali klik, ubah harga, ekspor CSV", "Mendukung 17 agen termasuk Claude Code, Codex, Gemini, dan Qwen"],
+      highlights: ["Status langsung, konteks, dan perkiraan biaya — notifikasi dan anggaran per agen tetap jalan dari baki sistem", "Pemakaian per hari, proyek, model, dan agen — filter sekali klik, ubah harga, ekspor CSV", "Mendukung 17 agen termasuk Claude Code, Codex, Gemini, dan Qwen"],
     },
     "pane-sticker": {
       tagline: "Overlay yang melabeli setiap pane Windows Terminal dengan direktori kerja aslinya",

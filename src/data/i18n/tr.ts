@@ -59,7 +59,7 @@ export default {
     },
     "agent-dash": {
       tagline: "Tüm yerel yapay zekâ kodlama ajanları tek pencerede — Claude Code, Codex, Gemini ve dahası: oturumlar, token, maliyet ve sistem yükü",
-      highlights: ["Canlı durum, bağlam ve tahmini maliyet; girdi beklenince uyarı", "Gün, proje, model ve ajana göre kullanım — tek tıkla filtrele, fiyatları düzenle, CSV'ye aktar", "Claude Code, Codex, Gemini ve Qwen dahil 17 ajanı destekler"],
+      highlights: ["Canlı durum, bağlam ve tahmini maliyet — tepsideyken bile bildirimler ve ajan başına bütçe", "Gün, proje, model ve ajana göre kullanım — tek tıkla filtrele, fiyatları düzenle, CSV'ye aktar", "Claude Code, Codex, Gemini ve Qwen dahil 17 ajanı destekler"],
     },
     "pane-sticker": {
       tagline: "Windows Terminal'in her bölmesine gerçek çalışma dizinini yazan bir bindirme",
